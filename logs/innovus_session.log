@@ -1,0 +1,3038 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2020 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v20.14-s095_1, built Mon Apr 19 14:41:42 PDT 2021
+Options:	
+Date:		Mon Nov  9 14:41:05 2026
+Host:		ECE.bmsce.ac.in (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (4cores*4cpus*Intel(R) Core(TM) i5-4590 CPU @ 3.30GHz 6144KB)
+OS:		CentOS Linux release 7.9.2009 (Core)
+
+License:
+		invs	Innovus Implementation System	20.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (15 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> win
+<CMD> set init_lef_file /opt/PDKs/digital/90nm/dig/lef/gsclib090_translated.lef
+<CMD> set init_verilog netlist/riscv_core_netlist.v
+<CMD> set init_top_cell riscv_core
+<CMD> set init_pwr_net VDD
+<CMD> set init_gnd_net VSS
+<CMD> set init_mmmc_file constraints/riscv_core.view
+<CMD> init_design
+#% Begin Load MMMC data ... (date=11/09 14:41:56, mem=637.6M)
+#% End Load MMMC data ... (date=11/09 14:41:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=638.4M, current mem=638.4M)
+rc_typ
+
+Loading LEF file /opt/PDKs/digital/90nm/dig/lef/gsclib090_translated.lef ...
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_POv', 
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_DIFF', 
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_PSUB', 
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_PIMP', 
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_NIMP', 
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_NWELL', 
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_PO', 
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_DIFFc', 
+**WARN: (IMPLF-155):	ViaRule only supports routing/cut layer, but poly layer found for viaRule 'M1_POLYc', 
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+Set DBUPerIGU to M2 pitch 580.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+viaInitial starts at Mon Nov  9 14:41:56 2026
+viaInitial ends at Mon Nov  9 14:41:56 2026
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from constraints/riscv_core.view
+Reading libs_max timing library '/opt/PDKs/digital/90nm/dig/lib/slow.lib' ...
+Read 479 cells in library 'slow' 
+Reading libs_min timing library '/opt/PDKs/digital/90nm/dig/lib/fast.lib' ...
+Read 479 cells in library 'fast' 
+*** End library_loading (cpu=0.02min, real=0.02min, mem=22.0M, fe_cpu=0.30min, fe_real=0.87min, fe_mem=787.2M) ***
+#% Begin Load netlist data ... (date=11/09 14:41:57, mem=657.2M)
+*** Begin netlist parsing (mem=787.2M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Created 479 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist 'netlist/riscv_core_netlist.v'
+
+*** Memory Usage v#1 (Current mem = 787.195M, initial mem = 284.301M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=787.2M) ***
+#% End Load netlist data ... (date=11/09 14:41:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=668.5M, current mem=668.5M)
+Set top cell to riscv_core.
+Hooked 958 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell riscv_core ...
+*** Netlist is unique.
+** info: there are 968 modules.
+** info: there are 4516 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 833.621M, initial mem = 284.301M) ***
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+Reading Capacitance Table File /opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl ...
+Cap table was created using Encounter 05.20-s112_1.
+Process name: gpdk090_9l.
+Importing multi-corner RC tables ... 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: func_max
+    RC-Corner Name        : rc_typ
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : '/opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+ 
+ Analysis View: func_min
+    RC-Corner Name        : rc_typ
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : '/opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl'
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+*Info: initialize multi-corner CTS.
+Reading timing constraints file 'netlist/riscv_core_out.sdc' ...
+Current (total cpu=0:00:18.9, real=0:00:54.0, peak res=928.7M, current mem=928.7M)
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File netlist/riscv_core_out.sdc, Line 9).
+
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File netlist/riscv_core_out.sdc, Line 10).
+
+riscv_core
+INFO (CTE): Reading of timing constraints file netlist/riscv_core_out.sdc completed, with 2 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=970.4M, current mem=970.4M)
+Current (total cpu=0:00:19.0, real=0:00:54.0, peak res=970.4M, current mem=970.4M)
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-155            9  ViaRule only supports routing/cut layer,...
+WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+WARNING   IMPFP-3961           2  The techSite '%s' has no related standar...
+WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+WARNING   TCLCMD-1461          2  Skipped unsupported command: %s          
+*** Message Summary: 974 warning(s), 0 error(s)
+
+<CMD> report_analysis_views
+func_max func_min
+
+
+
+
+Multi-Mode Analysis View Report
+_______________________________
+
++ ALL Views
+   |
+   + Analysis View:  func_max
+     |
+     + Delay Calc Corner: dc_max
+     |   |
+     |   + library_set: libs_max
+     |   |    |
+     |   |    + timing: /opt/PDKs/digital/90nm/dig/lib/slow.lib
+     |   |
+     |   |
+     |   |
+     |   + rc_corner: rc_typ
+     |   |    |
+     |   |    + cap_table: /opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl
+     |   |    |
+     |   |    + preRoute_res: 1
+     |   |    |
+     |   |    + postRoute_res: 1 1 1
+     |   |    |
+     |   |    + preRoute_cap: 1
+     |   |    |
+     |   |    + postRoute_cap: 1 1 1
+     |   |    |
+     |   |    + postRoute_xcap: 1 1 1
+     |   |    |
+     |   |    + preRoute_clkcap: 0
+     |   |    |
+     |   |    + postRoute_clkcap: 0 0 0
+     |   |    |
+     |   |    + preRoute_clkres: 0
+     |   |    |
+     |   |    + postRoute_clkres: 0 0 0
+     |   |
+     |   + si_enabled: true
+     |
+     + Constraint Mode: func
+     |   |
+netlist/riscv_core_out.sdc
+     |   + SDC Constraint Files: netlist/riscv_core_out.sdc
+   |
+   + Analysis View:  func_min
+     |
+     + Delay Calc Corner: dc_min
+     |   |
+     |   + library_set: libs_min
+     |   |    |
+     |   |    + timing: /opt/PDKs/digital/90nm/dig/lib/fast.lib
+     |   |
+     |   |
+     |   |
+     |   + rc_corner: rc_typ
+     |   |    |
+     |   |    + cap_table: /opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl
+     |   |    |
+     |   |    + preRoute_res: 1
+     |   |    |
+     |   |    + postRoute_res: 1 1 1
+     |   |    |
+     |   |    + preRoute_cap: 1
+     |   |    |
+     |   |    + postRoute_cap: 1 1 1
+     |   |    |
+     |   |    + postRoute_xcap: 1 1 1
+     |   |    |
+     |   |    + preRoute_clkcap: 0
+     |   |    |
+     |   |    + postRoute_clkcap: 0 0 0
+     |   |    |
+     |   |    + preRoute_clkres: 0
+     |   |    |
+     |   |    + postRoute_clkres: 0 0 0
+     |   |
+     |   + si_enabled: true
+     |
+     + Constraint Mode: func
+     |   |
+netlist/riscv_core_out.sdc
+     |   + SDC Constraint Files: netlist/riscv_core_out.sdc
+   |
+<CMD> report_analysis_views
+func_max func_min
+
+
+
+
+Multi-Mode Analysis View Report
+_______________________________
+
++ ALL Views
+   |
+   + Analysis View:  func_max
+     |
+     + Delay Calc Corner: dc_max
+     |   |
+     |   + library_set: libs_max
+     |   |    |
+     |   |    + timing: /opt/PDKs/digital/90nm/dig/lib/slow.lib
+     |   |
+     |   |
+     |   |
+     |   + rc_corner: rc_typ
+     |   |    |
+     |   |    + cap_table: /opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl
+     |   |    |
+     |   |    + preRoute_res: 1
+     |   |    |
+     |   |    + postRoute_res: 1 1 1
+     |   |    |
+     |   |    + preRoute_cap: 1
+     |   |    |
+     |   |    + postRoute_cap: 1 1 1
+     |   |    |
+     |   |    + postRoute_xcap: 1 1 1
+     |   |    |
+     |   |    + preRoute_clkcap: 0
+     |   |    |
+     |   |    + postRoute_clkcap: 0 0 0
+     |   |    |
+     |   |    + preRoute_clkres: 0
+     |   |    |
+     |   |    + postRoute_clkres: 0 0 0
+     |   |
+     |   + si_enabled: true
+     |
+     + Constraint Mode: func
+     |   |
+netlist/riscv_core_out.sdc
+     |   + SDC Constraint Files: netlist/riscv_core_out.sdc
+   |
+   + Analysis View:  func_min
+     |
+     + Delay Calc Corner: dc_min
+     |   |
+     |   + library_set: libs_min
+     |   |    |
+     |   |    + timing: /opt/PDKs/digital/90nm/dig/lib/fast.lib
+     |   |
+     |   |
+     |   |
+     |   + rc_corner: rc_typ
+     |   |    |
+     |   |    + cap_table: /opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl
+     |   |    |
+     |   |    + preRoute_res: 1
+     |   |    |
+     |   |    + postRoute_res: 1 1 1
+     |   |    |
+     |   |    + preRoute_cap: 1
+     |   |    |
+     |   |    + postRoute_cap: 1 1 1
+     |   |    |
+     |   |    + postRoute_xcap: 1 1 1
+     |   |    |
+     |   |    + preRoute_clkcap: 0
+     |   |    |
+     |   |    + postRoute_clkcap: 0 0 0
+     |   |    |
+     |   |    + preRoute_clkres: 0
+     |   |    |
+     |   |    + postRoute_clkres: 0 0 0
+     |   |
+     |   + si_enabled: true
+     |
+     + Constraint Mode: func
+     |   |
+netlist/riscv_core_out.sdc
+     |   + SDC Constraint Files: netlist/riscv_core_out.sdc
+   |
+<CMD> report_analysis_views
+func_max func_min
+
+
+
+
+Multi-Mode Analysis View Report
+_______________________________
+
++ ALL Views
+   |
+   + Analysis View:  func_max
+     |
+     + Delay Calc Corner: dc_max
+     |   |
+     |   + library_set: libs_max
+     |   |    |
+     |   |    + timing: /opt/PDKs/digital/90nm/dig/lib/slow.lib
+     |   |
+     |   |
+     |   |
+     |   + rc_corner: rc_typ
+     |   |    |
+     |   |    + cap_table: /opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl
+     |   |    |
+     |   |    + preRoute_res: 1
+     |   |    |
+     |   |    + postRoute_res: 1 1 1
+     |   |    |
+     |   |    + preRoute_cap: 1
+     |   |    |
+     |   |    + postRoute_cap: 1 1 1
+     |   |    |
+     |   |    + postRoute_xcap: 1 1 1
+     |   |    |
+     |   |    + preRoute_clkcap: 0
+     |   |    |
+     |   |    + postRoute_clkcap: 0 0 0
+     |   |    |
+     |   |    + preRoute_clkres: 0
+     |   |    |
+     |   |    + postRoute_clkres: 0 0 0
+     |   |
+     |   + si_enabled: true
+     |
+     + Constraint Mode: func
+     |   |
+netlist/riscv_core_out.sdc
+     |   + SDC Constraint Files: netlist/riscv_core_out.sdc
+   |
+   + Analysis View:  func_min
+     |
+     + Delay Calc Corner: dc_min
+     |   |
+     |   + library_set: libs_min
+     |   |    |
+     |   |    + timing: /opt/PDKs/digital/90nm/dig/lib/fast.lib
+     |   |
+     |   |
+     |   |
+     |   + rc_corner: rc_typ
+     |   |    |
+     |   |    + cap_table: /opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl
+     |   |    |
+     |   |    + preRoute_res: 1
+     |   |    |
+     |   |    + postRoute_res: 1 1 1
+     |   |    |
+     |   |    + preRoute_cap: 1
+     |   |    |
+     |   |    + postRoute_cap: 1 1 1
+     |   |    |
+     |   |    + postRoute_xcap: 1 1 1
+     |   |    |
+     |   |    + preRoute_clkcap: 0
+     |   |    |
+     |   |    + postRoute_clkcap: 0 0 0
+     |   |    |
+     |   |    + preRoute_clkres: 0
+     |   |    |
+     |   |    + postRoute_clkres: 0 0 0
+     |   |
+     |   + si_enabled: true
+     |
+     + Constraint Mode: func
+     |   |
+netlist/riscv_core_out.sdc
+     |   + SDC Constraint Files: netlist/riscv_core_out.sdc
+   |
+<CMD> report_clocks
+     +-----------------------------------------------------------------------------+ 
+     |                             Clock Descriptions                              | 
+     |-----------------------------------------------------------------------------| 
+     |       |        |          |        |       |       |       Attributes       | 
+     |-------+--------+----------+--------+-------+-------+------------------------| 
+     | Clock | Source |   View   | Period |  Lead | Trail | Generated | Propagated | 
+     |  Name |        |          |        |       |       |           |            | 
+     |-------+--------+----------+--------+-------+-------+-----------+------------| 
+     |  clk  |  clk   | func_max | 10.000 | 0.000 | 5.000 |     n     |     n      | 
+     +-----------------------------------------------------------------------------+ 
+<CMD> check_timing
+AAE DB initialization (MEM=1158.6 CPU=0:00:00.0 REAL=0:00:00.0) 
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: riscv_core
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=1174.43)
+Total number of fetched objects 4619
+End delay calculation. (MEM=1222.56 CPU=0:00:00.5 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=1195.48 CPU=0:00:00.7 REAL=0:00:01.0)
+     +----------------------------------------------------------------------------------+ 
+     |                               TIMING CHECK SUMMARY                               | 
+     |----------------------------------------------------------------------------------| 
+     |       Warning        |              Warning Description               |  Number  | 
+     |                      |                                                |    of    | 
+     |                      |                                                | Warnings | 
+     |----------------------+------------------------------------------------+----------| 
+     | ideal_clock_waveform | Clock waveform is ideal                        |        1 | 
+     | no_drive             | No drive assertion                             |       66 | 
+     | no_input_delay       | No input delay assertion with respect to clock |        1 | 
+     | uncons_endpoint      | Unconstrained signal arriving at end point     |       32 | 
+     +----------------------------------------------------------------------------------+ 
+<CMD> check_timing -verbose
+     +----------------------------------------------------------------------------------+ 
+     |                               TIMING CHECK SUMMARY                               | 
+     |----------------------------------------------------------------------------------| 
+     |       Warning        |              Warning Description               |  Number  | 
+     |                      |                                                |    of    | 
+     |                      |                                                | Warnings | 
+     |----------------------+------------------------------------------------+----------| 
+     | ideal_clock_waveform | Clock waveform is ideal                        |        1 | 
+     | no_drive             | No drive assertion                             |       66 | 
+     | no_input_delay       | No input delay assertion with respect to clock |        1 | 
+     | uncons_endpoint      | Unconstrained signal arriving at end point     |       32 | 
+     +----------------------------------------------------------------------------------+ 
+     +----------------------------------------------------------------------------+ 
+     |                            TIMING CHECK DETAIL                             | 
+     |----------------------------------------------------------------------------| 
+     |      Pin       |                    Warning                     |   View   | 
+     |----------------+------------------------------------------------+----------| 
+     |      clk       | No drive assertion                             | func_max | 
+     |     rst_n      | No drive assertion                             | func_max | 
+     | imem_rdata[31] | No drive assertion                             | func_max | 
+     | imem_rdata[30] | No drive assertion                             | func_max | 
+     | imem_rdata[29] | No drive assertion                             | func_max | 
+     | imem_rdata[28] | No drive assertion                             | func_max | 
+     | imem_rdata[27] | No drive assertion                             | func_max | 
+     | imem_rdata[26] | No drive assertion                             | func_max | 
+     | imem_rdata[25] | No drive assertion                             | func_max | 
+     | imem_rdata[24] | No drive assertion                             | func_max | 
+     | imem_rdata[23] | No drive assertion                             | func_max | 
+     | imem_rdata[22] | No drive assertion                             | func_max | 
+     | imem_rdata[21] | No drive assertion                             | func_max | 
+     | imem_rdata[20] | No drive assertion                             | func_max | 
+     | imem_rdata[19] | No drive assertion                             | func_max | 
+     | imem_rdata[18] | No drive assertion                             | func_max | 
+     | imem_rdata[17] | No drive assertion                             | func_max | 
+     | imem_rdata[16] | No drive assertion                             | func_max | 
+     | imem_rdata[15] | No drive assertion                             | func_max | 
+     | imem_rdata[14] | No drive assertion                             | func_max | 
+     | imem_rdata[13] | No drive assertion                             | func_max | 
+     | imem_rdata[12] | No drive assertion                             | func_max | 
+     | imem_rdata[11] | No drive assertion                             | func_max | 
+     | imem_rdata[10] | No drive assertion                             | func_max | 
+     |  imem_rdata[9] | No drive assertion                             | func_max | 
+     |  imem_rdata[8] | No drive assertion                             | func_max | 
+     |  imem_rdata[7] | No drive assertion                             | func_max | 
+     |  imem_rdata[6] | No drive assertion                             | func_max | 
+     |  imem_rdata[5] | No drive assertion                             | func_max | 
+     |  imem_rdata[4] | No drive assertion                             | func_max | 
+     |  imem_rdata[3] | No drive assertion                             | func_max | 
+     |  imem_rdata[2] | No drive assertion                             | func_max | 
+     |  imem_rdata[1] | No drive assertion                             | func_max | 
+     |  imem_rdata[0] | No drive assertion                             | func_max | 
+     | dmem_rdata[31] | No drive assertion                             | func_max | 
+     | dmem_rdata[30] | No drive assertion                             | func_max | 
+     | dmem_rdata[29] | No drive assertion                             | func_max | 
+     | dmem_rdata[28] | No drive assertion                             | func_max | 
+     | dmem_rdata[27] | No drive assertion                             | func_max | 
+     | dmem_rdata[26] | No drive assertion                             | func_max | 
+     | dmem_rdata[25] | No drive assertion                             | func_max | 
+     | dmem_rdata[24] | No drive assertion                             | func_max | 
+     | dmem_rdata[23] | No drive assertion                             | func_max | 
+     | dmem_rdata[22] | No drive assertion                             | func_max | 
+     | dmem_rdata[21] | No drive assertion                             | func_max | 
+     | dmem_rdata[20] | No drive assertion                             | func_max | 
+     | dmem_rdata[19] | No drive assertion                             | func_max | 
+     | dmem_rdata[18] | No drive assertion                             | func_max | 
+     | dmem_rdata[17] | No drive assertion                             | func_max | 
+     | dmem_rdata[16] | No drive assertion                             | func_max | 
+     | dmem_rdata[15] | No drive assertion                             | func_max | 
+     | dmem_rdata[14] | No drive assertion                             | func_max | 
+     | dmem_rdata[13] | No drive assertion                             | func_max | 
+     | dmem_rdata[12] | No drive assertion                             | func_max | 
+     | dmem_rdata[11] | No drive assertion                             | func_max | 
+     | dmem_rdata[10] | No drive assertion                             | func_max | 
+     |  dmem_rdata[9] | No drive assertion                             | func_max | 
+     |  dmem_rdata[8] | No drive assertion                             | func_max | 
+     |  dmem_rdata[7] | No drive assertion                             | func_max | 
+     |  dmem_rdata[6] | No drive assertion                             | func_max | 
+     |  dmem_rdata[5] | No drive assertion                             | func_max | 
+     |  dmem_rdata[4] | No drive assertion                             | func_max | 
+     |  dmem_rdata[3] | No drive assertion                             | func_max | 
+     |  dmem_rdata[2] | No drive assertion                             | func_max | 
+     |  dmem_rdata[1] | No drive assertion                             | func_max | 
+     |  dmem_rdata[0] | No drive assertion                             | func_max | 
+     |     rst_n      | No input delay assertion with respect to clock | func_max | 
+     |  pc_reg[0]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[1]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[3]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[5]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[7]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[9]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[11]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[13]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[15]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[17]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[19]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[21]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[23]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[25]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[27]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[29]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[30]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[31]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[2]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[6]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[4]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[28]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[18]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[24]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[22]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[10]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[20]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[8]/RN  | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[12]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[14]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[26]/RN | Unconstrained signal arriving at end point     | func_max | 
+     |  pc_reg[16]/RN | Unconstrained signal arriving at end point     | func_max | 
+     +----------------------------------------------------------------------------+ 
+     +---------------------+ 
+     |  TIMING CHECK IDEAL | 
+     |       CLOCKS        | 
+     |---------------------| 
+     |  Clock   |   View   | 
+     | Waveform |          | 
+     |----------+----------| 
+     |   clk    | func_max | 
+     +---------------------+ 
+invalid command name "report_units"
+<CMD> help globalNetConnect
+
+Usage: globalNetConnect [-help] [<globalNetName>] [-all] [-autoTie]
+                        [-disconnect] [-hierarchicalInstance <string>]
+                        [-instanceBasename <string>] [-net <string>]
+                        [-netlistOverride] [-nonHierarchical] [-override]
+                        [-pin <string>] [-powerDomain <string>]
+                        [-region {x1 y1 x2 y2}] [-singleInstance <string>]
+                        [-type {pgpin tiehi tielo net}] [-verbose]
+
+-help                             # Prints out the command usage
+<globalNetName>                   # Name of the global net to be connected.
+                                  # (string, optional)
+-all                              # apply to all specified nets/pins
+                                  # (bool, optional)
+-autoTie                          # automatically tie off specified P/G pins
+                                  # (bool, optional)
+-disconnect                       # disconnect p/g net connection, this option
+                                  # only works with
+                                  # -singleInstance/-hierarchicalInstance/-instanceBasename,
+                                  # -type pgpin and -pin options. (bool, optional)
+-hierarchicalInstance <string>    # hierarchical instance name
+                                  # (string, optional)
+-instanceBasename <string>        # cell instance basename pattern
+                                  # (string, optional)
+-net <string>                     # net basename pattern (string, optional)
+-netlistOverride                  # override netlist connections
+                                  # (bool, optional)
+-nonHierarchical                  # non hierarchical cell instance
+                                  # (bool, optional)
+-override                         # override existing setting (bool, optional)
+-pin <string>                     # pin name pattern (string, optional)
+-powerDomain <string>             # power domain name (string, optional)
+-region {x1 y1 x2 y2}             # region (box, optional)
+-singleInstance <string>          # cell instance name (string, optional)
+-type {pgpin tiehi tielo net}     # global net type (enum, optional)
+-verbose                          # turn verbose on (bool, optional)
+
+
+<CMD> help globalNetConnect
+
+Usage: globalNetConnect [-help] [<globalNetName>] [-all] [-autoTie]
+                        [-disconnect] [-hierarchicalInstance <string>]
+                        [-instanceBasename <string>] [-net <string>]
+                        [-netlistOverride] [-nonHierarchical] [-override]
+                        [-pin <string>] [-powerDomain <string>]
+                        [-region {x1 y1 x2 y2}] [-singleInstance <string>]
+                        [-type {pgpin tiehi tielo net}] [-verbose]
+
+-help                             # Prints out the command usage
+<globalNetName>                   # Name of the global net to be connected.
+                                  # (string, optional)
+-all                              # apply to all specified nets/pins
+                                  # (bool, optional)
+-autoTie                          # automatically tie off specified P/G pins
+                                  # (bool, optional)
+-disconnect                       # disconnect p/g net connection, this option
+                                  # only works with
+                                  # -singleInstance/-hierarchicalInstance/-instanceBasename,
+                                  # -type pgpin and -pin options. (bool, optional)
+-hierarchicalInstance <string>    # hierarchical instance name
+                                  # (string, optional)
+-instanceBasename <string>        # cell instance basename pattern
+                                  # (string, optional)
+-net <string>                     # net basename pattern (string, optional)
+-netlistOverride                  # override netlist connections
+                                  # (bool, optional)
+-nonHierarchical                  # non hierarchical cell instance
+                                  # (bool, optional)
+-override                         # override existing setting (bool, optional)
+-pin <string>                     # pin name pattern (string, optional)
+-powerDomain <string>             # power domain name (string, optional)
+-region {x1 y1 x2 y2}             # region (box, optional)
+-singleInstance <string>          # cell instance name (string, optional)
+-type {pgpin tiehi tielo net}     # global net type (enum, optional)
+-verbose                          # turn verbose on (bool, optional)
+
+
+<CMD> help globalNetConnect
+
+Usage: globalNetConnect [-help] [<globalNetName>] [-all] [-autoTie]
+                        [-disconnect] [-hierarchicalInstance <string>]
+                        [-instanceBasename <string>] [-net <string>]
+                        [-netlistOverride] [-nonHierarchical] [-override]
+                        [-pin <string>] [-powerDomain <string>]
+                        [-region {x1 y1 x2 y2}] [-singleInstance <string>]
+                        [-type {pgpin tiehi tielo net}] [-verbose]
+
+-help                             # Prints out the command usage
+<globalNetName>                   # Name of the global net to be connected.
+                                  # (string, optional)
+-all                              # apply to all specified nets/pins
+                                  # (bool, optional)
+-autoTie                          # automatically tie off specified P/G pins
+                                  # (bool, optional)
+-disconnect                       # disconnect p/g net connection, this option
+                                  # only works with
+                                  # -singleInstance/-hierarchicalInstance/-instanceBasename,
+                                  # -type pgpin and -pin options. (bool, optional)
+-hierarchicalInstance <string>    # hierarchical instance name
+                                  # (string, optional)
+-instanceBasename <string>        # cell instance basename pattern
+                                  # (string, optional)
+-net <string>                     # net basename pattern (string, optional)
+-netlistOverride                  # override netlist connections
+                                  # (bool, optional)
+-nonHierarchical                  # non hierarchical cell instance
+                                  # (bool, optional)
+-override                         # override existing setting (bool, optional)
+-pin <string>                     # pin name pattern (string, optional)
+-powerDomain <string>             # power domain name (string, optional)
+-region {x1 y1 x2 y2}             # region (box, optional)
+-singleInstance <string>          # cell instance name (string, optional)
+-type {pgpin tiehi tielo net}     # global net type (enum, optional)
+-verbose                          # turn verbose on (bool, optional)
+
+
+<CMD> help floorPlan
+
+Usage: floorPlan [-help] [-adjustToSite] [-coreMarginsBy <io|die>]
+                 [-dieSizeByIoHeight <min|max>] [-flip <n|s|f>]
+                 [-fplanOrigin <center|llcorner>] [-noResize] [-noSnapToGrid]
+                 [-overlapSameSiteRow] {-b <die_box io_box core_box> | -s <W H Left Bottom Right Top> | -d <W H Left Bottom Right Top> | -r <aspectRatio [rowDensity [Left Bottom Right Top]]> | -su <aspectRatio [stdCellDensity [Left Bottom Right Top]]> | -keepShape <util>} [-site <name> | -siteOnly <name>]
+
+-help                                   # Prints out the command usage
+-adjustToSite                           # floorplan boxes is multiple times of
+                                        # io site or core site's width
+                                        # (bool, optional)
+-b <die_box io_box core_box>            # specify all 3 boxes of floorplan
+                                        # (list, required)
+-coreMarginsBy <io|die>                 # core margin to io or die
+                                        # (string, optional)
+-d <W H Left Bottom Right Top>          # by DIE size and core to edge
+                                        # (list, required)
+-dieSizeByIoHeight <min|max>            # use max or min io height for inital
+                                        # die size (string, optional)
+-flip <n|s|f>                           # to flip rows (string, optional)
+-fplanOrigin <center|llcorner>          # set fplan origin at center or lower
+                                        # left (string, optional)
+-keepShape <util>                       # target utilization after resize
+                                        # (float, required)
+-noResize                               # check if need do floorplan if
+                                        # everthing is same (bool, optional)
+-noSnapToGrid                           # do not change input floorplan boxes
+                                        # (bool, optional)
+-overlapSameSiteRow                     # allow same site row overlapping
+                                        # (bool, optional)
+-r <aspectRatio [rowDensity [Left Bottom Right Top]]>
+                                        # by aspectRatio, density and core to
+                                        # edge (list, required)
+-s <W H Left Bottom Right Top>          # by core size and core to edge
+                                        # (list, required)
+-site <name>                            # default tech site name
+                                        # (string, optional)
+-siteOnly <name>                        # default tech site name, only create
+                                        # row for the site (string, optional)
+-su <aspectRatio [stdCellDensity [Left Bottom Right Top]]>
+                                        # by aspectRatio, density and core to
+                                        # edge (list, required)
+
+
+<CMD> globalNetConnect VDD -type pgpin -pin VDD -all -verbose
+4516 new pwr-pin connections were made to global net 'VDD'.
+<CMD> globalNetConnect VSS -type pgpin -pin VSS -all -verbose
+4516 new gnd-pin connections were made to global net 'VSS'.
+<CMD> floorPlan -site gsclib090site -r 1.0 0.6 5 5 5 5
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+**WARN: (IMPFP-325):	Floorplan of the design is resized. All current floorplan objects are automatically derived based on specified new floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+<CMD> zoomBox 334.80800 169.20950 347.15500 176.15500
+<CMD> fit
+<CMD> help addRing
+
+Usage: addRing [-help]
+               [-around {each_block each_reef power_domain default_power_domain selected cluster shared_cluster user_defined}]
+               [-center <0|1>] [-exclude_selected <0|1>]
+               [-extend_corner {tl tr bl br lt lb rt rb}] [-follow {core io}]
+               [-jog_distance <real_value>] -nets <name-or-value>
+               [-offset_adjustment {automatic fixed}] [-rectangle <0|1>]
+               [-skip_side {top bottom left right}]
+               [-snap_wire_center_to_grid {None Grid Half_Grid Either}]
+               [-threshold {value|auto}] [-type {core_rings block_rings}]
+               [-uda <subclass_string>] [-use_interleaving_wire_group <0|1>]
+               [-use_wire_group <0|1>] [-use_wire_group_bits <value>]
+               [-use_wire_group_reinforcement <0|1>]
+               [-use_wire_group_reinforcement_group_via <0|1>]
+               [-use_wire_group_reinforcement_spacing_width {spacing width}]
+               [-user_defined_region <x1 y1 x2 y2 ...>] {-layer {layer | {top top_layer bottom bottom_layer left left_layer right right_layer}} } {-width {value | {top top_width bottom bottom_width left left_width right right_width}} } {-spacing {value | {top top_spacing bottom bottom_spacing left left_spacing right right_spacing}} } [-offset {value | {top top_offset bottom bottom_offset left left_offset right right_offset}} ]
+
+-help                                      # Prints out the command usage
+-around {each_block each_reef power_domain default_power_domain selected cluster shared_cluster user_defined}
+                                           # around the objects to create rings (enum, optional)
+-center <0|1>                              # the center the core rings between
+                                           # the I/O pads and core boundaries
+                                           # (bool, optional)
+-exclude_selected <0|1>                    # exclude seleted objects
+                                           # (bool, optional)
+-extend_corner {tl tr bl br lt lb rt rb}
+                                           # extends the specified segment of
+                                           # the ring to specified dirction
+                                           # (enum_list, optional)
+-follow {core io}                          # core rings are placed along the
+                                           # core boundary or the I/O boundary
+                                           # (enum, optional)
+-jog_distance <real_value>                 # minimum jog distance
+                                           # (string, optional)
+-layer {layer | {top top_layer bottom bottom_layer left left_layer right right_layer}}
+                                           # layer name (string, required)
+-nets <name-or-value>                      # net name list (string, required)
+-offset {value | {top top_offset bottom bottom_offset left left_offset right right_offset}}
+                                           # offset value (string, optional)
+-offset_adjustment {automatic fixed}       # offset adjustment (enum, optional)
+-rectangle <0|1>                           # rectangle rings only
+                                           # (bool, optional)
+-skip_side {top bottom left right}         # specify which side will be skipped
+                                           # from creating ring
+                                           # (enum_list, optional)
+-snap_wire_center_to_grid {None Grid Half_Grid Either}
+                                           # snap wire center to routing grid (enum, optional)
+-spacing {value | {top top_spacing bottom bottom_spacing left left_spacing right right_spacing}}
+                                           # spacing value (string, optional)
+-threshold {value|auto}                    # merge with pre-routed rings if
+                                           # within spacing threshold
+                                           # (string, optional)
+-type {core_rings block_rings}             # the ring type (enum, optional)
+-uda <subclass_string>                     # user defined attribute subclass
+                                           # (string, optional)
+-use_interleaving_wire_group <0|1>         # interleaving (bool, optional)
+-use_wire_group <0|1>                      # connects multiple wires from the
+                                           # same net together (bool, optional)
+-use_wire_group_bits <value>               # the net number of the wire group
+                                           # (int, optional)
+-use_wire_group_reinforcement <0|1>        # reinforcement stripes
+                                           # (bool, optional)
+-use_wire_group_reinforcement_group_via <0|1>
+                                           # make group vias at ring corner (bool, optional)
+-use_wire_group_reinforcement_spacing_width {spacing width}
+                                           # specify spacing and width (string, optional)
+-user_defined_region <x1 y1 x2 y2 ...>     # the coordinates for a rectilinear
+                                           # region (string, optional)
+-width {value | {top top_width bottom bottom_width left left_width right right_width}}
+                                           # width value (string, required)
+
+
+<CMD> help sroute
+
+Usage: sroute [-help] [-allowJogging <0|1>] [-allowLayerChange <0|1>]
+              [-area {x1 y1 x2 y2}]
+              [-blockPin {useLef all onBoundary leftBoundary rightBoundary topBoundary bottomBoundary abutPins}]
+              [-blockPinLayerRange {minLayerName maxLayerName}]
+              [-blockPinTarget {nearestTarget boundaryWithPin farthestPadRing blockring ring stripe padring ringpin blockpin}]
+              [-blockPinWidthRange {min max}]
+              [-connect {blockPin corePin padPin padRing floatingStripe secondaryPowerPin}]
+              [-connectAlignedBlockAndPadPin {padPinAsTarget blockPinAsTarget}]
+              [-connectInsideArea] [-corePinCheckStdcellGeoms]
+              [-corePinLayer <layerNameList>]
+              [-corePinTarget {firstAfterRowEnd boundaryWithPin farthestPadRing none blockring ring stripe padring ringpin blockpin}]
+              [-corePinWidth <real>] [-crossoverViaLayerRange <bot top>]
+              [-deleteExistingRoutes] [-detailed_log]
+              [-floatingStripeTarget {blockring ring stripe padring ringpin blockpin followpin}]
+              [-inst {block/pad insts}]
+              [-layerChangeRange {bottomLayerName topLayerName}]
+              [-nets {net_list}] [-noBlockPinOneAmongOverlappedPins]
+              [-padCellSkipRoutingOnPadSide {top bottom left right}]
+              [-padPinLayerRange {minLayerName maxLayerName}]
+              [-padPinPortConnect {onePort allPort oneGeom allGeom preferLayer}]
+              [-padPinTarget {nearestTarget blockring ring stripe ringpin blockpin followpin}]
+              [-padPinWidth <real>] [-padRingLayer {layerNameList}]
+              [-padRingWidth <real>] [-powerDomains <powerDomainName>]
+              [-secondaryPinNet <net>+] [-secondaryPinRailLayer <layerName>]
+              [-secondaryPinRailVerticalStripeGrid {layerName width pitch}]
+              [-stripeLayerRange {minLayerName maxLayerName}]
+              [-targetObjListFile <objectListFileName>+]
+              [-targetViaLayerRange <bot top>] [-uda <subclass_string>]
+
+-help                                  # Prints out the command usage
+-allowJogging <0|1>                    # Allow jogging (bool, optional)
+-allowLayerChange <0|1>                # Allow layer change (bool, optional)
+-area {x1 y1 x2 y2}                    # Coordinates of area (box, optional)
+-blockPin {useLef all onBoundary leftBoundary rightBoundary topBoundary bottomBoundary abutPins}
+                                       # Block pins to connect (enum_list, optional)
+-blockPinLayerRange {minLayerName maxLayerName}
+                                       # Block pin layer range (string, optional)
+-blockPinTarget {nearestTarget boundaryWithPin farthestPadRing blockring ring stripe padring ringpin blockpin}
+                                       # Blockpin target (enum_list, optional)
+-blockPinWidthRange {min max}          # Block pin width range
+                                       # (string, optional)
+-connect {blockPin corePin padPin padRing floatingStripe secondaryPowerPin}
+                                       # Objects to route (enum_list, optional)
+-connectAlignedBlockAndPadPin {padPinAsTarget blockPinAsTarget}
+                                       # Whether block or pad pins can be
+                                       # connection targets for aligned pad or
+                                       # block pins (enum, optional)
+-connectInsideArea                     # Connect to targets inside specified
+                                       # area only (bool, optional)
+-corePinCheckStdcellGeoms              # Check standard cell geometries
+                                       # (bool, optional)
+-corePinLayer <layerNameList>          # Connect only to standcell pins on
+                                       # specified layers (string, optional)
+-corePinTarget {firstAfterRowEnd boundaryWithPin farthestPadRing none blockring ring stripe padring ringpin blockpin}
+                                       # Target for followpins (enum_list, optional)
+-corePinWidth <real>                   # Connect only to standcell pins with
+                                       # specified width (float, optional)
+-crossoverViaLayerRange <bot top>      # Crossover stack via layer range
+                                       # (string, optional)
+-deleteExistingRoutes                  # Delete existing connections
+                                       # (bool, optional)
+-detailed_log                          # Detailed logfile (bool, optional)
+-floatingStripeTarget {blockring ring stripe padring ringpin blockpin followpin}
+                                       # Target for stripes (enum_list, optional)
+-inst {block/pad insts}                # BLOCK/PAD insts to connect
+                                       # (string, optional)
+-layerChangeRange {bottomLayerName topLayerName}
+                                       # Routing layer range (string, optional)
+-nets {net_list}                       # Nets to route (string, optional)
+-noBlockPinOneAmongOverlappedPins      # Route all pins (including those that
+                                       # overlap) (bool, optional)
+-padCellSkipRoutingOnPadSide {top bottom left right}
+                                       # Skip routing on specified pad sides (enum_list, optional)
+-padPinLayerRange {minLayerName maxLayerName}
+                                       # Pad pin layer range (string, optional)
+-padPinPortConnect {onePort allPort oneGeom allGeom preferLayer}
+                                       # Number of connections to multiple
+                                       # ports/geometries (enum_list, optional)
+-padPinTarget {nearestTarget blockring ring stripe ringpin blockpin followpin}
+                                       # Padpin target (enum_list, optional)
+-padPinWidth <real>                    # Route only to pad pins with specified
+                                       # width (float, optional)
+-padRingLayer {layerNameList}          # Route only to pad ring on specified
+                                       # layers (string, optional)
+-padRingWidth <real>                   # Route only to pins with specified
+                                       # width (float, optional)
+-powerDomains <powerDomainName>        # Power domain selection
+                                       # (string, optional)
+-secondaryPinNet <net>+                # Secondary pin nets (string, optional)
+-secondaryPinRailLayer <layerName>     # Secondary pin rail layer
+                                       # (string, optional)
+-secondaryPinRailVerticalStripeGrid {layerName width pitch}
+                                       # Secondary pin stripe grid by layer
+                                       # name, width and pitch (string, optional)
+-stripeLayerRange {minLayerName maxLayerName}
+                                       # Floating stripe layer range (string, optional)
+-targetObjListFile <objectListFileName>+
+                                       # Target object list files (string, optional)
+-targetViaLayerRange <bot top>         # Target stack via layer range
+                                       # (string, optional)
+-uda <subclass_string>                 # User defined attribute subclass for
+                                       # wires (string, optional)
+
+
+<CMD> saveDesign riscv_core_floorplan.enc
+#% Begin save design ... (date=11/09 14:51:11, mem=987.9M)
+% Begin Save ccopt configuration ... (date=11/09 14:51:11, mem=989.9M)
+% End Save ccopt configuration ... (date=11/09 14:51:11, total cpu=0:00:00.0, real=0:00:00.0, peak res=990.7M, current mem=990.7M)
+% Begin Save netlist data ... (date=11/09 14:51:11, mem=990.7M)
+Writing Binary DB to riscv_core_floorplan.enc.dat/riscv_core.v.bin in single-threaded mode...
+% End Save netlist data ... (date=11/09 14:51:11, total cpu=0:00:00.0, real=0:00:00.0, peak res=991.0M, current mem=991.0M)
+Saving symbol-table file ...
+Saving congestion map file riscv_core_floorplan.enc.dat/riscv_core.route.congmap.gz ...
+% Begin Save AAE data ... (date=11/09 14:51:12, mem=991.6M)
+Saving AAE Data ...
+% End Save AAE data ... (date=11/09 14:51:12, total cpu=0:00:00.0, real=0:00:00.0, peak res=991.7M, current mem=991.7M)
+Saving preference file riscv_core_floorplan.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=11/09 14:51:12, mem=992.8M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=11/09 14:51:12, total cpu=0:00:00.0, real=0:00:00.0, peak res=992.8M, current mem=992.8M)
+Saving PG file riscv_core_floorplan.enc.dat/riscv_core.pg.gz, version#2, (Created by Innovus v20.14-s095_1 on Mon Nov  9 14:51:12 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1150.0M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=11/09 14:51:12, mem=992.9M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=11/09 14:51:12, total cpu=0:00:00.0, real=0:00:00.0, peak res=993.1M, current mem=993.1M)
+% Begin Save routing data ... (date=11/09 14:51:12, mem=993.1M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1154.0M) ***
+% End Save routing data ... (date=11/09 14:51:12, total cpu=0:00:00.0, real=0:00:00.0, peak res=997.3M, current mem=997.3M)
+Saving property file riscv_core_floorplan.enc.dat/riscv_core.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1157.0M) ***
+% Begin Save power constraints data ... (date=11/09 14:51:12, mem=997.8M)
+% End Save power constraints data ... (date=11/09 14:51:12, total cpu=0:00:00.0, real=0:00:00.0, peak res=997.9M, current mem=997.9M)
+rc_typ
+Generated self-contained design riscv_core_floorplan.enc.dat
+#% End save design ... (date=11/09 14:51:13, total cpu=0:00:00.4, real=0:00:02.0, peak res=1000.8M, current mem=1000.8M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> addRing -type core_rings -around default_power_domain -nets {VDD VSS} -width 1 -spacing 0.5 -offset 1 -layer {top Metal1 bottom Metal1 left Metal2 right Metal2}
+#% Begin addRing (date=11/09 14:51:17, mem=1000.8M)
+
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1189.3M)
+Ring generation is complete.
+vias are now being generated.
+addRing created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal1 |        4       |       NA       |
+|  Via1  |        8       |        0       |
+| Metal2 |        4       |       NA       |
++--------+----------------+----------------+
+#% End addRing (date=11/09 14:51:18, total cpu=0:00:00.0, real=0:00:01.0, peak res=1002.6M, current mem=1002.6M)
+<CMD> zoomBox 12.11250 64.18550 370.02450 247.55350
+<CMD> zoomBox 160.81200 130.15450 319.62050 211.51650
+<CMD> zoomBox 226.79000 159.42500 297.25550 195.52650
+<CMD> zoomBox 253.67550 170.02000 284.94150 186.03850
+<CMD> zoomBox 229.74950 161.69900 300.21600 197.80100
+<CMD> zoomBox 175.82600 142.94550 334.64150 224.31100
+<CMD> zoomBox 53.61350 101.04550 411.54500 284.42350
+<CMD> zoomBox -148.59700 32.65600 537.08850 383.95150
+<CMD> zoomBox -535.96900 -98.35550 777.59100 574.61700
+<CMD> zoomBox -690.97050 -180.31650 854.39450 611.41600
+<CMD> zoomBox -352.47200 -94.25800 596.57600 391.96500
+<CMD> zoomBox -271.66300 -73.71350 535.02750 339.57600
+<CMD> zoomBox -155.62950 -18.59600 427.20500 280.00600
+<CMD> zoomBox -29.28600 59.23750 391.81200 274.97750
+<CMD> zoomBox 48.49750 114.24200 352.74100 270.11400
+<CMD> zoomBox 283.76950 240.84200 284.31800 219.07150
+<CMD> zoomBox 249.79150 209.45400 318.98550 244.90400
+<CMD> zoomBox 228.61500 193.79350 341.28600 251.51800
+<CMD> gui_select -rect {286.47500 220.42000 289.18500 203.88850}
+<CMD> gui_select -rect {284.91650 235.73200 284.91650 224.01100}
+<CMD> pan -2.98100 -9.21150
+<CMD> pan -1.76150 1.96750
+<CMD> zoomBox 244.04800 246.80550 302.86300 276.93800
+<CMD> zoomBox 253.91450 255.19800 290.03500 273.70350
+<CMD> sroute -connect corePin -nets {VDD VSS}
+#% Begin sroute (date=11/09 14:53:29, mem=1002.8M)
+*** Begin SPECIAL ROUTE on Mon Nov  9 14:53:29 2026 ***
+SPECIAL ROUTE ran on directory: /home/student/cadWorkDir/myProjects/Digital/1BM23EC080000
+SPECIAL ROUTE ran on machine: ECE.bmsce.ac.in (Linux 3.10.0-1160.119.1.el7.x86_64 x86_64 3.30Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteConnectBlockPin set to false
+srouteConnectConverterPin set to false
+srouteConnectPadPin set to false
+srouteConnectStripe set to false
+srouteFollowCorePinEnd set to 3
+srouteFollowPadPin set to false
+srouteJogControl set to "preferWithChanges differentLayer"
+sroutePadPinAllPorts set to true
+sroutePreserveExistingRoutes set to true
+srouteRoutePowerBarPortOnBothDir set to true
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 2299.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+Read in 19 layers, 9 routing layers, 1 overlap layer
+Read in 2 nondefault rules, 0 used
+Read in 487 macros, 107 used
+Read in 106 components
+  106 core components: 106 unplaced, 0 placed, 0 fixed
+Read in 169 logical pins
+Read in 169 nets
+Read in 2 special nets, 2 routed
+Read in 212 terminals
+2 nets selected.
+
+Begin power routing ...
+CPU time for FollowPin 0 seconds
+CPU time for FollowPin 0 seconds
+  Number of Core ports routed: 202
+  Number of Followpin connections: 101
+End power routing: cpu: 0:00:00, real: 0:00:00, peak: 2311.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 0 via definition ...Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+
+sroute created 303 wires.
+ViaGen created 202 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal1 |       303      |       NA       |
+|  Via1  |       202      |        0       |
++--------+----------------+----------------+
+#% End sroute (date=11/09 14:53:29, total cpu=0:00:00.3, real=0:00:00.0, peak res=1008.9M, current mem=1008.9M)
+<CMD> help verifyConnectivity
+
+Usage: verifyConnectivity [-help] [-allPGPinPort] [-append] [-dividePowerNet]
+                          [-error <integer>] [-markerOnHighestLayer]
+                          [-noAntenna] [-noFill] [-noFloatingMetal] [-noOpen]
+                          [-noSoftPGConnect] [-noUnConnPin] [-noUnroutedNet]
+                          [-noWeakConnect] [-preferredTopLayer <integer>]
+                          [-rawViolsMark] [-removeOldOpenVio] [-tsv <string>]
+                          [-type {all regular special}] [-useNewOpenVio]
+                          [-useVirtualConnection] [-warning <integer>] [-net <string> | -selected ] [-connLoop | -geomLoop | -geomConnect ] [-report <string> ]
+
+-help                           # Prints out the command usage
+-allPGPinPort                   # Verify all PG ports connection.
+                                # (bool, optional)
+-append                         # Displays incremental results in the Violation
+                                # Browser (bool, optional)
+-connLoop                       # Checks for connectivity loops in regular
+                                # wires (bool, optional)
+-dividePowerNet                 # Divides power nets into four subareas for
+                                # connectivity verification (bool, optional)
+-error <integer>                # Specifies the maximum number of errors to
+                                # report (int, optional)
+-geomConnect                    # Uses a geometrical model instead of the
+                                # center-line model to check regular nets
+                                # (bool, optional)
+-geomLoop                       # Checks for loop violations of regular nets
+                                # using a geometrical model (bool, optional)
+-markerOnHighestLayer           # Marker on the highest layer (bool, optional)
+-net <string>                   # Specifies whether to check named nets
+                                # (string, optional)
+-noAntenna                      # Ignores violations due to unconnected wires
+                                # (bool, optional)
+-noFill                         # Specifies that metal fill should also be
+                                # checked (bool, optional)
+-noFloatingMetal                # Ignore floating metals that do not connected
+                                # to any pin shapes (bool, optional)
+-noOpen                         # Ignores open violations (bool, optional)
+-noSoftPGConnect                # Disables utilizing masterslice layers in
+                                # connectivity check (bool, optional)
+-noUnConnPin                    # Ignores unconnected-pin violations
+                                # (bool, optional)
+-noUnroutedNet                  # Ignores nets that are not routed
+                                # (bool, optional)
+-noWeakConnect                  # Disables checking for routing to more than
+                                # one port of the weakly connected pin ports
+                                # (bool, optional)
+-preferredTopLayer <integer>    # Specifies the preferred top layer to check
+                                # (int, optional)
+-rawViolsMark                   # Displays violation markers for opens as the
+                                # bounding box of the island (bool, optional)
+-removeOldOpenVio               # remove old open violation (bool, optional)
+-report <string>                # Specifies the report file for connectivity
+                                # violation data (string, optional)
+-selected                       # Specifies whether to check selected nets or
+                                # nets connected to the pins of selected
+                                # instances/macros (bool, optional)
+-tsv <string>                   # Specifies the TSV abstract die files to
+                                # verify connectivity between the current die
+                                # and the adjacent dies (string, optional)
+-type {all regular special}     # Specifies the type of wires to verify
+                                # (enum, optional)
+-useNewOpenVio                  # Use an open violation marker to show
+                                # unconnected objects (bool, optional)
+-useVirtualConnection           # Implies a virtual connection for all bumps
+                                # and external I/O pins of the same net
+                                # (bool, optional)
+-warning <integer>              # Specifies the maximum number of warnings to
+                                # report (int, optional)
+
+
+<CMD> verifyConnectivity -type special -net VDD -allPGPinPort -report verify_vdd_special.rpt
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Mon Nov  9 14:54:38 2026
+
+Design Name: riscv_core
+Database Units: 2000
+Design Boundary: (0.0000, 0.0000) (274.6300, 271.4400)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+*** Checking Net VDD
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Mon Nov  9 14:54:38 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.000M)
+
+<CMD> verifyConnectivity -type special -net VSS -allPGPinPort -report verify_vss_special.rpt
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Mon Nov  9 14:54:43 2026
+
+Design Name: riscv_core
+Database Units: 2000
+Design Boundary: (0.0000, 0.0000) (274.6300, 271.4400)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+*** Checking Net VSS
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Mon Nov  9 14:54:43 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.000M)
+
+<CMD> help place_design
+
+Usage: place_design [-help] [-concurrent_macros] [-incremental]
+                    [-noPrePlaceOpt] [-no_refine_macro]
+
+-help                                     # Prints out the command usage
+-concurrent_macros                        # mixed size placement
+                                          # (bool, optional)
+-incremental                              # Incremental placement
+                                          # (bool, optional)
+-noPrePlaceOpt                            # Disable pre-place optimization
+                                          # (bool, optional)
+-no_refine_macro                          # no macro legalize (bool, optional)
+
+
+<CMD> saveDesign riscv_core_pg.enc
+#% Begin save design ... (date=11/09 14:55:42, mem=1009.6M)
+% Begin Save ccopt configuration ... (date=11/09 14:55:42, mem=1009.6M)
+% End Save ccopt configuration ... (date=11/09 14:55:42, total cpu=0:00:00.0, real=0:00:00.0, peak res=1009.8M, current mem=1009.8M)
+% Begin Save netlist data ... (date=11/09 14:55:42, mem=1009.8M)
+Writing Binary DB to riscv_core_pg.enc.dat/riscv_core.v.bin in single-threaded mode...
+% End Save netlist data ... (date=11/09 14:55:42, total cpu=0:00:00.0, real=0:00:00.0, peak res=1009.8M, current mem=1009.8M)
+Saving symbol-table file ...
+Saving congestion map file riscv_core_pg.enc.dat/riscv_core.route.congmap.gz ...
+% Begin Save AAE data ... (date=11/09 14:55:42, mem=1009.8M)
+Saving AAE Data ...
+% End Save AAE data ... (date=11/09 14:55:42, total cpu=0:00:00.0, real=0:00:00.0, peak res=1009.8M, current mem=1009.8M)
+Saving preference file riscv_core_pg.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=11/09 14:55:43, mem=1010.1M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=11/09 14:55:43, total cpu=0:00:00.0, real=0:00:00.0, peak res=1010.1M, current mem=1010.1M)
+Saving PG file riscv_core_pg.enc.dat/riscv_core.pg.gz, version#2, (Created by Innovus v20.14-s095_1 on Mon Nov  9 14:55:43 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1204.0M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=11/09 14:55:43, mem=1010.3M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=11/09 14:55:43, total cpu=0:00:00.0, real=0:00:00.0, peak res=1010.3M, current mem=1010.3M)
+% Begin Save routing data ... (date=11/09 14:55:43, mem=1010.3M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1204.0M) ***
+% End Save routing data ... (date=11/09 14:55:43, total cpu=0:00:00.0, real=0:00:00.0, peak res=1010.3M, current mem=1010.3M)
+Saving property file riscv_core_pg.enc.dat/riscv_core.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1207.0M) ***
+% Begin Save power constraints data ... (date=11/09 14:55:43, mem=1010.3M)
+% End Save power constraints data ... (date=11/09 14:55:43, total cpu=0:00:00.0, real=0:00:00.0, peak res=1010.3M, current mem=1010.3M)
+rc_typ
+Generated self-contained design riscv_core_pg.enc.dat
+#% End save design ... (date=11/09 14:55:43, total cpu=0:00:00.3, real=0:00:01.0, peak res=1040.9M, current mem=1009.7M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> place_design
+**ERROR: (IMPSP-9099):	Scan chains exist in this design but are not defined for 50.00% flops. Placement and timing QoR can be severely impacted in this case!
+It is highly recommend to define scan chains either through input scan def (preferred) or specifyScanChain.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+*** Starting placeDesign default flow ***
+*** Start deleteBufferTree ***
+Info: Detect buffers to remove automatically.
+Analyzing netlist ...
+Updating netlist
+
+*summary: 25 instances (buffers/inverters) removed
+*** Finish deleteBufferTree (0:00:00.3) ***
+**INFO: Enable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 101.
+**WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+Set Default Net Delay as 0 ps.
+Set Default Net Load as 0 pF. 
+**INFO: Analyzing IO path groups for slack adjustment
+Effort level <high> specified for reg2reg_tmp.21000 path_group
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: riscv_core
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=1237.73)
+Total number of fetched objects 4598
+End delay calculation. (MEM=1288.94 CPU=0:00:00.5 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=1288.94 CPU=0:00:00.6 REAL=0:00:01.0)
+**INFO: Disable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 1000.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+**INFO: Pre-place timing setting for timing analysis already disabled
+Deleted 0 physical inst  (cell - / prefix -).
+INFO: #ExclusiveGroups=0
+INFO: There are no Exclusive Groups.
+*** Starting "NanoPlace(TM) placement v#9 (mem=1279.4M)" ...
+*** Build Buffered Sizing Timing Model
+(cpu=0:00:01.8 mem=1287.4M) ***
+*** Build Virtual Sizing Timing Model
+(cpu=0:00:01.9 mem=1287.4M) ***
+No user-set net weight.
+Net fanout histogram:
+2		: 2346 (51.0%) nets
+3		: 557 (12.1%) nets
+4     -	14	: 1561 (33.9%) nets
+15    -	39	: 109 (2.4%) nets
+40    -	79	: 12 (0.3%) nets
+80    -	159	: 12 (0.3%) nets
+160   -	319	: 0 (0.0%) nets
+320   -	639	: 0 (0.0%) nets
+640   -	1279	: 1 (0.0%) nets
+1280  -	2559	: 0 (0.0%) nets
+2560  -	5119	: 0 (0.0%) nets
+5120+		: 0 (0.0%) nets
+Options: timingDriven clkGateAware ignoreScan pinGuide congEffort=auto gpeffort=medium 
+Scan chains were not defined.
+#std cell=4495 (0 fixed + 4495 movable) #buf cell=0 #inv cell=253 #block=0 (0 floating + 0 preplaced)
+#ioInst=0 #net=4598 #term=20343 #term/net=4.42, #fixedIo=0, #floatIo=0, #fixedPin=0, #floatPin=169
+stdCell: 4495 single + 0 double + 0 multi
+Total standard cell length = 15.8030 (mm), area = 0.0412 (mm^2)
+Estimated cell power/ground rail width = 0.408 um
+Average module density = 0.598.
+Density for the design = 0.598.
+       = stdcell_area 54493 sites (41246 um^2) / alloc_area 91100 sites (68954 um^2).
+Pin Density = 0.2233.
+            = total # of pins 20343 / total area 91100.
+=== lastAutoLevel = 8 
+Clock gating cells determined by native netlist tracing.
+Iteration  1: Total net bbox = 3.479e-09 (4.80e-10 3.00e-09)
+              Est.  stn bbox = 3.739e-09 (5.22e-10 3.22e-09)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1341.2M
+Iteration  2: Total net bbox = 3.479e-09 (4.80e-10 3.00e-09)
+              Est.  stn bbox = 3.739e-09 (5.22e-10 3.22e-09)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1341.2M
+Iteration  3: Total net bbox = 9.667e+01 (5.11e+01 4.56e+01)
+              Est.  stn bbox = 1.292e+02 (6.83e+01 6.09e+01)
+              cpu = 0:00:00.1 real = 0:00:00.0 mem = 1350.2M
+Active setup views:
+    func_max
+Iteration  4: Total net bbox = 9.591e+04 (4.08e+04 5.51e+04)
+              Est.  stn bbox = 1.340e+05 (5.71e+04 7.69e+04)
+              cpu = 0:00:01.0 real = 0:00:01.0 mem = 1350.2M
+Iteration  5: Total net bbox = 1.038e+05 (4.51e+04 5.87e+04)
+              Est.  stn bbox = 1.477e+05 (6.50e+04 8.27e+04)
+              cpu = 0:00:01.3 real = 0:00:02.0 mem = 1350.2M
+Iteration  6: Total net bbox = 1.140e+05 (4.96e+04 6.44e+04)
+              Est.  stn bbox = 1.613e+05 (7.07e+04 9.06e+04)
+              cpu = 0:00:02.4 real = 0:00:02.0 mem = 1352.8M
+Iteration  7: Total net bbox = 1.406e+05 (6.26e+04 7.80e+04)
+              Est.  stn bbox = 1.923e+05 (8.60e+04 1.06e+05)
+              cpu = 0:00:00.1 real = 0:00:00.0 mem = 1352.8M
+Iteration  8: Total net bbox = 1.406e+05 (6.26e+04 7.80e+04)
+              Est.  stn bbox = 1.923e+05 (8.60e+04 1.06e+05)
+              cpu = 0:00:01.3 real = 0:00:02.0 mem = 1352.8M
+Iteration  9: Total net bbox = 1.233e+05 (5.59e+04 6.74e+04)
+              Est.  stn bbox = 1.701e+05 (7.72e+04 9.29e+04)
+              cpu = 0:00:02.3 real = 0:00:03.0 mem = 1354.8M
+Iteration 10: Total net bbox = 1.247e+05 (5.66e+04 6.81e+04)
+              Est.  stn bbox = 1.717e+05 (7.79e+04 9.37e+04)
+              cpu = 0:00:00.7 real = 0:00:00.0 mem = 1356.8M
+Iteration 11: Total net bbox = 1.524e+05 (6.93e+04 8.31e+04)
+              Est.  stn bbox = 2.043e+05 (9.30e+04 1.11e+05)
+              cpu = 0:00:06.9 real = 0:00:06.0 mem = 1356.8M
+Iteration 12: Total net bbox = 1.524e+05 (6.93e+04 8.31e+04)
+              Est.  stn bbox = 2.043e+05 (9.30e+04 1.11e+05)
+              cpu = 0:00:00.0 real = 0:00:01.0 mem = 1356.8M
+Iteration 13: Total net bbox = 1.524e+05 (6.93e+04 8.31e+04)
+              Est.  stn bbox = 2.043e+05 (9.30e+04 1.11e+05)
+              cpu = 0:00:00.0 real = 0:00:00.0 mem = 1356.8M
+*** cost = 1.524e+05 (6.93e+04 8.31e+04) (cpu for global=0:00:13.4) real=0:00:15.0***
+Info: 0 clock gating cells identified, 0 (on average) moved 0/3
+Solver runtime cpu: 0:00:11.5 real: 0:00:11.4
+Core Placement runtime cpu: 0:00:11.8 real: 0:00:12.0
+**WARN: (IMPSP-9025):	No scan chain specified/traced.
+Type 'man IMPSP-9025' for more detail.
+*** Starting refinePlace (0:02:17 mem=1372.8M) ***
+Total net bbox length = 1.524e+05 (6.929e+04 8.314e+04) (ext = 2.409e+04)
+Move report: Detail placement moves 4495 insts, mean move: 1.82 um, max move: 45.79 um 
+	Max move on inst (g67057__1666): (82.10, 92.58) --> (82.07, 138.33)
+	Runtime: CPU: 0:00:00.5 REAL: 0:00:00.0 MEM: 1372.8MB
+Summary Report:
+Instances move: 4495 (out of 4495 movable)
+Instances flipped: 0
+Mean displacement: 1.82 um
+Max displacement: 45.79 um (Instance: g67057__1666) (82.1045, 92.5765) -> (82.07, 138.33)
+	Length: 8 sites, height: 1 rows, site name: gsclib090site, cell type: NOR2X2
+Total net bbox length = 1.495e+05 (6.642e+04 8.309e+04) (ext = 2.393e+04)
+Runtime: CPU: 0:00:00.5 REAL: 0:00:00.0 MEM: 1372.8MB
+*** Finished refinePlace (0:02:17 mem=1372.8M) ***
+*** End of Placement (cpu=0:00:16.6, real=0:00:18.0, mem=1369.8M) ***
+default core: bins with density > 0.750 =  4.55 % ( 5 / 110 )
+Density distribution unevenness ratio = 9.453%
+*** Free Virtual Timing Model ...(mem=1369.8M)
+**INFO: Enable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 101.
+**WARN: (IMPDC-1629):	The default delay limit was set to 101. This is less than the default of 1000 and may result in inaccurate delay calculation for nets with a fanout higher than the setting.  If needed, the default delay limit may be adjusted by running the command 'set delaycal_use_default_delay_limit'.
+Set Default Net Delay as 0 ps.
+Set Default Net Load as 0 pF. 
+**INFO: Analyzing IO path groups for slack adjustment
+Effort level <high> specified for reg2reg_tmp.21000 path_group
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: riscv_core
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=1358.25)
+Total number of fetched objects 4598
+End delay calculation. (MEM=1385.46 CPU=0:00:00.5 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1385.46 CPU=0:00:00.6 REAL=0:00:01.0)
+**INFO: Disable pre-place timing setting for timing analysis
+Set Using Default Delay Limit as 1000.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Info: Disable timing driven in postCTS congRepair.
+
+Starting congRepair ...
+[NR-eGR] Track table information for default rule: 
+[NR-eGR] Metal1 has no routable track
+[NR-eGR] Metal2 has single uniform track structure
+[NR-eGR] Metal3 has single uniform track structure
+[NR-eGR] Metal4 has single uniform track structure
+[NR-eGR] Metal5 has single uniform track structure
+[NR-eGR] Metal6 has single uniform track structure
+[NR-eGR] Metal7 has single uniform track structure
+[NR-eGR] Metal8 has single uniform track structure
+[NR-eGR] Metal9 has single uniform track structure
+[NR-eGR] Read 214 PG shapes
+[NR-eGR] #Routing Blockages  : 0
+[NR-eGR] #Instance Blockages : 0
+[NR-eGR] #PG Blockages       : 214
+[NR-eGR] #Halo Blockages     : 0
+[NR-eGR] #Boundary Blockages : 0
+[NR-eGR] Num Prerouted Nets = 0  Num Prerouted Wires = 0
+[NR-eGR] Read numTotalNets=4557  numIgnoredNets=0
+[NR-eGR] There are 1 clock nets ( 0 with NDR ).
+[NR-eGR] ============ Routing rule table ============
+[NR-eGR] Rule id: 0  Nets: 4557 
+[NR-eGR] ========================================
+[NR-eGR] 
+[NR-eGR] Layer group 1: route 4557 net(s) in layer range [2, 9]
+[NR-eGR] Early Global Route overflow of layer group 1: 0.00% H + 0.00% V. EstWL: 1.692246e+05um
+[NR-eGR] Congestion Analysis By layer: (blocked Gcells are excluded) 
+[NR-eGR]                        OverCon            
+[NR-eGR]                         #Gcell     %Gcell
+[NR-eGR]       Layer                (0)    OverCon 
+[NR-eGR] ----------------------------------------------
+[NR-eGR]  Metal1  (1)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal2  (2)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal3  (3)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal4  (4)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal5  (5)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal6  (6)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal7  (7)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal8  (8)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal9  (9)         0( 0.00%)   ( 0.00%) 
+[NR-eGR] ----------------------------------------------
+[NR-eGR] Total                0( 0.00%)   ( 0.00%) 
+[NR-eGR] 
+[NR-eGR] Overflow after Early Global Route (GR compatible) 0.00% H + 0.00% V
+[NR-eGR] Overflow after Early Global Route 0.00% H + 0.00% V
+Early Global Route congestion estimation runtime: 0.10 seconds, mem = 1383.9M
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+Skipped repairing congestion.
+[NR-eGR] Started Export DB wires ( Curr Mem: 1383.95 MB )
+[NR-eGR] Started Export all nets ( Curr Mem: 1383.95 MB )
+[NR-eGR] Finished Export all nets ( CPU: 0.02 sec, Real: 0.02 sec, Curr Mem: 1383.95 MB )
+[NR-eGR] Started Set wire vias ( Curr Mem: 1383.95 MB )
+[NR-eGR] Finished Set wire vias ( CPU: 0.00 sec, Real: 0.00 sec, Curr Mem: 1383.95 MB )
+[NR-eGR] Finished Export DB wires ( CPU: 0.02 sec, Real: 0.03 sec, Curr Mem: 1383.95 MB )
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Metal1  (1F) length: 0.000000e+00um, number of vias: 20133
+[NR-eGR] Metal2  (2V) length: 6.763074e+04um, number of vias: 31808
+[NR-eGR] Metal3  (3H) length: 7.534171e+04um, number of vias: 2374
+[NR-eGR] Metal4  (4V) length: 2.622408e+04um, number of vias: 386
+[NR-eGR] Metal5  (5H) length: 6.287345e+03um, number of vias: 0
+[NR-eGR] Metal6  (6V) length: 0.000000e+00um, number of vias: 0
+[NR-eGR] Metal7  (7H) length: 0.000000e+00um, number of vias: 0
+[NR-eGR] Metal8  (8V) length: 0.000000e+00um, number of vias: 0
+[NR-eGR] Metal9  (9H) length: 0.000000e+00um, number of vias: 0
+[NR-eGR] Total length: 1.754839e+05um, number of vias: 54701
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Total eGR-routed clock nets wire length: 5.423870e+03um 
+[NR-eGR] --------------------------------------------------------------------------
+Early Global Route wiring runtime: 0.11 seconds, mem = 1304.9M
+Tdgp not successfully inited but do clear! skip clearing
+End of congRepair (cpu=0:00:00.2, real=0:00:01.0)
+*** Finishing placeDesign default flow ***
+**ERROR: (IMPSP-9099):	Scan chains exist in this design but are not defined for 50.00% flops. Placement and timing QoR can be severely impacted in this case!
+It is highly recommend to define scan chains either through input scan def (preferred) or specifyScanChain.
+**placeDesign ... cpu = 0: 0:20, real = 0: 0:22, mem = 1304.9M **
+Tdgp not successfully inited but do clear! skip clearing
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPDC-1629           2  The default delay limit was set to %d. T...
+WARNING   IMPSP-9025           1  No scan chain specified/traced.          
+ERROR     IMPSP-9099           2  Scan chains exist in this design but are...
+*** Message Summary: 3 warning(s), 2 error(s)
+
+<CMD> help checkPlace
+
+Usage: checkPlace [-help] [<violationReportFileName>] [-clearMarker]
+                  [-honorPrerouteForFiller] [-ignoreFillerInUtil]
+                  [-ignoreOutOfCore] [-inst <string>] [-ioPinBlockage]
+                  [-macroBlockage] [-noCheckPinAccess] [-noHalo] [-noHardFence]
+                  [-noPreplaced] [-selectedOnly]
+
+-help                                  # Prints out the command usage
+<violationReportFileName>              # Specifies the report file
+                                       # (string, optional)
+-clearMarker                           # Removes the violation markers from a
+                                       # previous checkPlace run, without
+                                       # rerunning checkPlace (bool, optional)
+-honorPrerouteForFiller                # Checks for placement blockage
+                                       # violations on physical instances
+                                       # placed under preroutes or specified by
+                                       # setPrerouteAsObs (bool, optional)
+-ignoreFillerInUtil                    # Ignore filler cells in calculating
+                                       # utilization (bool, optional)
+-ignoreOutOfCore                       # Skips instances outside the core
+                                       # design area (bool, optional)
+-inst <string>                         # the list of instances to check
+                                       # (string, optional)
+-ioPinBlockage                         # Instructs legalization routines to
+                                       # treat top-level I/O pins as fixed
+                                       # metal obstructions while placing
+                                       # standard cell instances at the block
+                                       # level (bool, optional)
+-macroBlockage                         # Checks if a block-cell is overlapping
+                                       # any macro-specifc blockages in design
+                                       # (bool, optional)
+-noCheckPinAccess                      # Specifies to not check for pin access
+                                       # violations (bool, optional)
+-noHalo                                # Skips block halos (bool, optional)
+-noHardFence                           # Ignores fence and region placement
+                                       # constraints (bool, optional)
+-noPreplaced                           # Does not check fixed instances
+                                       # (bool, optional)
+-selectedOnly                          # Only selected instances are checked
+                                       # for legality (bool, optional)
+
+
+<CMD> zoomBox 235.37250 243.97150 304.56950 279.42300
+<CMD> zoomBox 199.82200 222.44300 332.38450 290.35850
+<CMD> zoomBox 141.22000 194.69450 357.07700 305.28400
+<CMD> zoomBox -5.52350 138.23700 407.99400 350.09300
+<CMD> zoomBox -119.65250 94.97300 452.69000 388.19950
+<CMD> zoomBox 310.55100 268.08650 312.61600 309.04200
+<CMD> zoomBox 199.05000 238.01250 379.21600 330.31650
+<CMD> fit
+<CMD> checkPlace checkplace.rpt
+Begin checking placement ... (start mem=1332.0M, init mem=1356.0M)
+*info: Placed = 4495          
+*info: Unplaced = 0           
+Placement Density:59.82%(41246/68954)
+Placement Density (including fixed std cells):59.82%(41246/68954)
+Finished checkPlace (total: cpu=0:00:00.1, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=1356.0M)
+<CMD> verifyConnectivity -type all -net VDD -allPGPinPort -report verify_vdd_placed.rpt
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Mon Nov  9 14:58:22 2026
+
+Design Name: riscv_core
+Database Units: 2000
+Design Boundary: (0.0000, 0.0000) (274.6300, 271.4400)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+*** Checking Net VDD
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Mon Nov  9 14:58:22 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.000M)
+
+<CMD> verifyConnectivity -type all -net VSS -allPGPinPort -report verify_vss_placed.rpt
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Mon Nov  9 14:58:25 2026
+
+Design Name: riscv_core
+Database Units: 2000
+Design Boundary: (0.0000, 0.0000) (274.6300, 271.4400)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+*** Checking Net VSS
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Mon Nov  9 14:58:25 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.000M)
+
+<CMD> help checkPinAssignment
+
+Usage: checkPinAssignment [-help] [-outFile <fileName>] [<topCellName> | -ptn <partitionName list> ] [-ptn <partitionName list> | {-pin_file <fileName> [-exclude_ptn <string>]} | -exclude_pin_file <fileName>] [ -report_violating_pin ] [-ignore {bus_guide net_group pin_abutment pin_depth pin_group pin_guide pin_layer pin_min_area pin_on_fence pin_on_track pin_spacing pin_spacing_constraint pin_spacing_routeBlk pin_width clones logical_pin pin_color unplaced} ] [ [-preCheck [-skipCheck {overlap layer spacingConstraint fixedIoPins multiTermNet masterClone netGroup connection relativeOrientRelation gridTrackAlignment symmetryOffset masterCloneSize alignZone}] [-excludeNetFile <fileName>] ] | { [-ptn <partitionName list>] [-pin {pinName list}] [-pin_file <fileName>] [-exclude_pin_file <fileName>] [-ignore {bus_guide net_group pin_abutment pin_depth pin_group pin_guide pin_layer pin_min_area pin_on_fence pin_on_track pin_spacing pin_spacing_constraint pin_spacing_routeBlk pin_width clones logical_pin pin_color unplaced}] [-report_violating_pin ] [-exclude_ptn <string>] } ]
+
+-help                                      # Prints out the command usage
+<topCellName>                              # Specifies top cell name
+                                           # (string, optional)
+-excludeNetFile <fileName>                 # Exclude checkinh on following nets
+                                           # (string, optional)
+-exclude_pin_file <fileName>               # Specify pin-list to be excluded
+                                           # for partition in a file
+                                           # (string, optional)
+-exclude_ptn <string>                      # Specifies the list of exluded
+                                           # partition for pin-file
+                                           # (string, optional)
+-ignore {bus_guide net_group pin_abutment pin_depth pin_group pin_guide pin_layer pin_min_area pin_on_fence pin_on_track pin_spacing pin_spacing_constraint pin_spacing_routeBlk pin_width clones logical_pin pin_color unplaced}
+                                           # Check and report one category from
+                                           # the list of type of checks.
+                                           # (enum_list, optional)
+-outFile <fileName>                        # Print the output in the specified
+                                           # file (default file is
+                                           # <design_name>.checkPin.rpt)
+                                           # (string, optional)
+-pin {pinName list}                        # Specifies list of pins
+                                           # (string, optional)
+-pin_file <fileName>                       # Specify pin-list for partition in
+                                           # a file (string, optional)
+-preCheck                                  #   (bool, optional)
+-ptn <partitionName list>                  # Specifies name of the partition
+                                           # (string, optional)
+-report_violating_pin                      # Reports all the pins with
+                                           # violation. (bool, optional)
+-skipCheck {overlap layer spacingConstraint fixedIoPins multiTermNet masterClone netGroup connection relativeOrientRelation gridTrackAlignment symmetryOffset masterCloneSize alignZone}
+                                           # Skip checking the category from
+                                           # the list of type of checks.
+                                           # (enum_list, optional)
+
+
+<CMD> checkPinAssignment -report_violating_pin -outFile reports/pin_assignment.rpt
+#% Begin checkPinAssignment (date=11/09 14:58:59, mem=1066.4M)
+Checking pins of top cell riscv_core ... completed
+
+============================================================================================================================
+                                                 checkPinAssignment Summary
+============================================================================================================================
+Partition    | pads  | pins   | legal  | illegal | internal | internal illegal | FT     | FT illegal | constant | unplaced |
+============================================================================================================================
+riscv_core   |     0 |    169 |      0 |       0 |        0 |                0 |      0 |          0 |        0 |      169 |
+============================================================================================================================
+TOTAL        |     0 |    169 |      0 |       0 |        0 |                0 |      0 |          0 |        0 |      169 |
+============================================================================================================================
+#% End checkPinAssignment (date=11/09 14:58:59, total cpu=0:00:00.0, real=0:00:00.0, peak res=1068.4M, current mem=1068.4M)
+<CMD> man IMPSP-9099
+<CMD> zoomBox -20.07550 52.42800 284.15000 208.29100
+<CMD> zoomBox 49.87800 86.88050 208.68650 168.24250
+<CMD> zoomBox 92.37550 107.81050 162.84100 143.91200
+<CMD> zoomBox 111.23150 117.09700 142.49850 133.11600
+<CMD> zoomBox 117.03450 119.95550 136.23700 129.79350
+<CMD> zoomBox 118.42000 120.63750 134.74250 129.00000
+<CMD> zoomBox 117.03400 119.95500 136.23750 129.79350
+<CMD> zoomBox 115.40350 119.15200 137.99650 130.72700
+<CMD> zoomBox 111.22900 117.09650 142.49950 133.11700
+<CMD> zoomBox 97.45450 110.31250 157.35850 141.00300
+<CMD> zoomBox 79.34750 101.39450 176.89150 151.36900
+<CMD> zoomBox 61.32450 92.51800 196.33400 161.68700
+<CMD> zoomBox 49.86300 86.87300 208.69800 168.24850
+<CMD> zoomBox 97.45300 110.31100 157.35900 141.00250
+<CMD> zoomBox 113.48450 118.20600 140.06550 131.82400
+<CMD> zoomBox 119.59700 121.21550 133.47250 128.32450
+<CMD> zoomBox 121.44850 122.12750 131.47450 127.26400
+<CMD> zoomBox 122.17200 122.48400 130.69400 126.85000
+<CMD> zoomBox 121.41400 122.14950 131.44000 127.28600
+<CMD> zoomBox 122.81600 122.76800 130.06000 126.47950
+<CMD> zoomBox 126.32250 124.67600 126.38750 124.96350
+<CMD> zoomBox 125.76300 124.53400 126.83950 125.08550
+<CMD> zoomBox 125.16900 124.26250 127.23250 125.31950
+<CMD> zoomBox 124.03250 123.74250 127.98600 125.76800
+<CMD> zoomBox 123.11900 123.32500 128.59100 126.12850
+<CMD> zoomBox 122.53800 123.05950 128.97650 126.35800
+<CMD> zoomBox 121.85500 122.74750 129.42950 126.62800
+<CMD> zoomBox 123.11850 123.32450 128.59150 126.12850
+<CMD> zoomBox 123.61150 123.55000 128.26400 125.93350
+<CMD> saveDesign riscv_core_placed.enc
+#% Begin save design ... (date=11/09 15:01:01, mem=1072.1M)
+% Begin Save ccopt configuration ... (date=11/09 15:01:01, mem=1072.1M)
+% End Save ccopt configuration ... (date=11/09 15:01:01, total cpu=0:00:00.0, real=0:00:00.0, peak res=1072.2M, current mem=1072.2M)
+% Begin Save netlist data ... (date=11/09 15:01:01, mem=1072.2M)
+Writing Binary DB to riscv_core_placed.enc.dat/riscv_core.v.bin in single-threaded mode...
+% End Save netlist data ... (date=11/09 15:01:01, total cpu=0:00:00.0, real=0:00:00.0, peak res=1072.2M, current mem=1072.2M)
+Saving symbol-table file ...
+Saving congestion map file riscv_core_placed.enc.dat/riscv_core.route.congmap.gz ...
+% Begin Save AAE data ... (date=11/09 15:01:01, mem=1072.4M)
+Saving AAE Data ...
+% End Save AAE data ... (date=11/09 15:01:01, total cpu=0:00:00.0, real=0:00:00.0, peak res=1072.4M, current mem=1072.4M)
+Saving preference file riscv_core_placed.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=11/09 15:01:01, mem=1072.7M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=11/09 15:01:02, total cpu=0:00:00.0, real=0:00:01.0, peak res=1072.7M, current mem=1072.7M)
+Saving PG file riscv_core_placed.enc.dat/riscv_core.pg.gz, version#2, (Created by Innovus v20.14-s095_1 on Mon Nov  9 15:01:02 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1348.1M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=11/09 15:01:02, mem=1072.7M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=11/09 15:01:02, total cpu=0:00:00.0, real=0:00:00.0, peak res=1072.7M, current mem=1072.7M)
+% Begin Save routing data ... (date=11/09 15:01:02, mem=1072.7M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1348.1M) ***
+% End Save routing data ... (date=11/09 15:01:02, total cpu=0:00:00.1, real=0:00:00.0, peak res=1072.9M, current mem=1072.9M)
+Saving property file riscv_core_placed.enc.dat/riscv_core.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1351.1M) ***
+% Begin Save power constraints data ... (date=11/09 15:01:02, mem=1072.9M)
+% End Save power constraints data ... (date=11/09 15:01:02, total cpu=0:00:00.0, real=0:00:00.0, peak res=1072.9M, current mem=1072.9M)
+rc_typ
+Generated self-contained design riscv_core_placed.enc.dat
+#% End save design ... (date=11/09 15:01:02, total cpu=0:00:00.4, real=0:00:01.0, peak res=1072.9M, current mem=1071.6M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> help editPin
+
+Usage: editPin [-help] [-end {x y}] [-fixedPin] [-global_location]
+               [-include_rectilinear_edge] [-masterCloneAware]
+               [-offsetEnd <float>] [-offsetStart <float>]
+               -pin {pinName | pinNameList} [-pinDepth <float>]
+               [-pinWidth <float>] [-skipWrappingPins]
+               [-snap {TRACK USERGRID MGRID}]
+               [-spreadDirection {clockwise counterclockwise both}]
+               [-start { x y}] [-use <string>] [ { -layer {layerId | layerIdList} | {[-layerH <layerId>] [-layerV <layerId>]} } [-layer_priority ] [-assign {x y} | -pattern {fill_track fill_layer fill_optimised fill_diagonal fill_sinusoidal fill_checkerboard}]] [ -side <string> | -edge <integer> ] [ -cell <string> | {-hinst <hinstName> [-refMaster ]} ] [ -fixOverlap  [ -honorConstraint  ]] [ -pattern {fill_track fill_layer fill_optimised fill_diagonal fill_sinusoidal fill_checkerboard} [ -reverse_alternate  ]] [ -spacing <string> [ -unit {MICRON TRACK} ]] [ -assign {x y} | -spreadType {START CENTER SIDE EDGE RANGE} | -pattern {fill_track fill_layer fill_optimised fill_diagonal fill_sinusoidal fill_checkerboard}]
+
+-help                            # Prints out the command usage
+-assign {x y}                    # Preassigns a pin at the specified location. 
+                                 # (point, optional)
+-cell <string>                   # Specifies the name of the module.
+                                 # (string, optional)
+-edge <integer>                  # For rectilinear partitions, specifies the
+                                 # edge along which the pins will be placed.
+                                 # (int, optional)
+-end {x y}                       # For pin spreading along a range, specifies
+                                 # the coordinates where pins should end.
+                                 # (point, optional)
+-fixOverlap                      # Bool value true|1 specifies that the pins
+                                 # should be moved to the closest acceptable
+                                 # position such that pins do not overlap and
+                                 # value false|0 will not remove any overlap.
+                                 # (bool, optional)
+-fixedPin                        # A value of true|1 sets the pin status to
+                                 # Fixed. (bool, optional)
+-global_location                 # Specifies that all the loc are global
+                                 # (bool, optional)
+-hinst <hinstName>               # Specifies the hinst name, including black
+                                 # box or committed partition and top.
+                                 # (string, optional)
+-honorConstraint                 # Specifies whether user-defined pin
+                                 # constraints should be honored. (bool, optional)
+-include_rectilinear_edge        # Include all edges coming in solution space.
+                                 # (bool, optional)
+-layer {layerId | layerIdList}   # Specifies the layer on which the pins will
+                                 # be assigned. (string, optional)
+-layerH <layerId>                # Specifies the preferred horizontal layer on
+                                 # which the pins will be assigned.
+                                 # (string, optional)
+-layerV <layerId>                # Specifies the preferred vertical layer on
+                                 # which the pins will be assigned.
+                                 # (string, optional)
+-layer_priority                  # Specifies that the input layer is given
+                                 # based on its priority. (bool, optional)
+-masterCloneAware                # To enable master-clone-context aware for
+                                 # feasibility checking (bool, optional)
+-offsetEnd <float>               # Sets the offset from the end of edge or side
+                                 # (in microns) to be considered as end point
+                                 # for placing the pin. (float, optional)
+-offsetStart <float>             # Sets the offset from the start of edge or
+                                 # side (in microns) to be considered as start
+                                 # point for placing the pin. (float, optional)
+-pattern {fill_track fill_layer fill_optimised fill_diagonal fill_sinusoidal fill_checkerboard}
+                                 # Specifies the multi-layer-spread-pattern to
+                                 # be followed by the set of selected pins.
+                                 # (enum, optional)
+-pin {pinName | pinNameList}     # Specifies the pins, or the list of pins of
+                                 # the specified module on which the command
+                                 # will run. (string, required)
+-pinDepth <float>                # Sets the depth of the pin in microns.
+                                 # (float, optional)
+-pinWidth <float>                # Sets the width of the pin in microns.
+                                 # (float, optional)
+-refMaster                       # Specifies that edge, spreadDirection, offset
+                                 # are with respect to master (bool, optional)
+-reverse_alternate               # Reverse of specified
+                                 # multi-layer-spread-pattern. (bool, optional)
+-side <string>                   # For rectangular partitions, specifies the
+                                 # side on which the pins will be placed.
+                                 # (string, optional)
+-skipWrappingPins                # For skipping pin wrapping on adjacent edge
+                                 # or same edge from other side (bool, optional)
+-snap {TRACK USERGRID MGRID}     # Specifies how the pins will be snapped.
+                                 # (enum, optional)
+-spacing <string>                # Displays the spacing between pins for
+                                 # multi-pin editing. (string, optional)
+-spreadDirection {clockwise counterclockwise both}
+                                 # Specifies the direction of pin placement
+                                 # from the start location along the partition
+                                 # fence. (enum, optional)
+-spreadType {START CENTER SIDE EDGE RANGE}
+                                 # Specifies how to spread pins along a block's
+                                 # edge. (enum, optional)
+-start { x y}                    # For pin spreading along a range, specifies
+                                 # the coordinates where pins should start.
+                                 # (point, optional)
+-unit {MICRON TRACK}             # Specifies the unit in microns or in tracks.
+                                 # (enum, optional)
+-use <string>                    # Specifies the +USE property of the partition
+                                 # pin. (string, optional)
+
+
+<CMD> help assignIoPins
+
+Usage: assignIoPins [-help] [-align] [-debugPinAll] [-debugPinFile <fileName>]
+                    [-improveSI] [ {-pin {pinList} | -pin_file <fileName> | -exclude_pin_file <fileName>} [-moveFixedPin ] [ -ignore_group_pins ]]
+
+-help                        # Prints out the command usage
+-align                       # If you specify this option, each top I/O pin
+                             # will be aligned with one of the instance pins
+                             # with which it is connected. (bool, optional)
+-debugPinAll                 # Specify debugging for all pins (bool, optional)
+-debugPinFile <fileName>     # Specify pin-list for partition or net in a file
+                             # for debugging (string, optional)
+-exclude_pin_file <fileName> # Specify pin-list to be excluded for partition in
+                             # a file (string, optional)
+-ignore_group_pins           # Partial non #optimizeOrder#opt_order# pinGroup
+                             # or netGroup pins ignored during selected pin
+                             # assignment. (bool, optional)
+-improveSI                   # Place pins as checkerboard on Mx+2 and Mx-2
+                             # layers to reduce signal-integrity problems down
+                             # the flow. (bool, optional)
+-moveFixedPin                # If you use this parameter, the specified pins
+                             # with a Fixed status can also be moved.
+                             # (bool, optional)
+-pin {pinList}               # Specifies that only the specified pins should be
+                             # assigned. (string, optional)
+-pin_file <fileName>         # Specify pin-list for partition in a file
+                             # (string, optional)
+
+
+<CMD> help setPinAssignMode
+
+Usage: setPinAssignMode [-help] [-reset]
+                        [-advanced_node_rule_support {true|false}]
+                        [-allow_unconnected_in_abutted_edge {true|false}]
+                        [-allowNonNdrNetPinsOnNdrTracks {true|false}]
+                        [-block_boundary_macro_distance <distanceInMicrons>]
+                        [-force_abutment_with_fixed {true|false}]
+                        [-max_distance_pairing <distance>]
+                        [-maxChannelWidthAsAbutted <channelWidthInMicrons>]
+                        [-pinEditInBatch {true|false}]
+                        [-pinOffStripe {below|all|none}]
+                        [-pinToStripeDistance {list_of_layer_distanceValue_pair}]
+                        [-pinToViaDistanceNonPrefDirection {list_of_layer_distanceValue_pair}]
+                        [-pinToViaDistancePrefDirection {list_of_layer_distanceValue_pair}>]
+                        [-promotedMacroMaxLayer <layerName>]
+                        [-promotedMacroMinLayer <layerName>]
+                        [-restrict_boundary_macro_distance <distanceInMicrons>]
+                        [-strict_abutment {true|false}]
+
+-help                                  # Prints out the command usage
+-reset                                 # Resets all or specified options to default value
+-advanced_node_rule_support {true|false}
+                                       # If you use this parameter, all the pin
+                                       # related command will use design object
+                                       # shapes for deciding pin location which
+                                       # will give accurate result but will
+                                       # have larger runtime. (bool, default=true)
+-allow_unconnected_in_abutted_edge {true|false}
+                                       # If you use this parameter, unconnected
+                                       # partition pin can be placed in abutted
+                                       # edge (bool, default=true)
+-allowNonNdrNetPinsOnNdrTracks {true|false}
+                                       # A true value allows general pins to be
+                                       # placed on ndr tracks if available.
+                                       # Alternately, if the value is set to
+                                       # false, the ndr-track rule is followed
+                                       # strictly and the net's pins are placed
+                                       # on matching ndr tracks only.
+                                       # (bool, default=true)
+-block_boundary_macro_distance <distanceInMicrons>
+                                       # This option blocks automatic pin
+                                       # assignment, from putting pins on the
+                                       # part of partition boundary facing
+                                       # block on layers with OBS, in the
+                                       # places where channel width between
+                                       # partition boundary and block is less
+                                       # than the value specified. For channel
+                                       # width below specified value, block all
+                                       # pins on boundary facing this channel
+                                       # on layers with OBS.
+                                       # (float, default=3, min=0, max=100)
+-force_abutment_with_fixed {true|false}    # For fixed abutted pins's connected
+                                           # pin, ignore soft constraints
+                                           # checks (bool, default=true)
+-max_distance_pairing <distance>       # Ignores moving corresponding connected
+                                       # pins of 2-pin-connection nets where
+                                       # distance (in microns) between the pins
+                                       # is equal or greater than distance
+                                       # specified
+                                       # (float, default=50, min=0, max=10000)
+-maxChannelWidthAsAbutted <channelWidthInMicrons>
+                                       # If you set this parameter value then
+                                       # all channel less than equal to
+                                       # specified value will be considered as
+                                       # abutted and abutment rules will be
+                                       # applied
+                                       # (float, default=3, min=0, max=400)
+-pinEditInBatch {true|false}           # To enable/disable pin-editing in batch
+                                       # mode. (bool, default=false)
+-pinOffStripe {below|all|none}         # Prevents the generation of pins on
+                                       # metal layers with respect to the power
+                                       # and ground stripe
+                                       # (enums={below all none}, default=none)
+-pinToStripeDistance {list_of_layer_distanceValue_pair}
+                                       # Layer specific, keep distance (in
+                                       # microns) from pin to stripe
+                                       # (string, default="")
+-pinToViaDistanceNonPrefDirection {list_of_layer_distanceValue_pair}
+                                       # Layer specific, keep distance (in
+                                       # microns) from pin to via-stack
+                                       # (string, default="")
+-pinToViaDistancePrefDirection {list_of_layer_distanceValue_pair}>
+                                       # Layer specific, keep distance (in
+                                       # microns) from pin to via-stack from
+                                       # the partition fence boundary
+                                       # (string, default="")
+-promotedMacroMaxLayer <layerName>     # Specifies the maximum metal layer name
+                                       # for promoting macro pins
+                                       # (string, default=31)
+-promotedMacroMinLayer <layerName>     # Specifies the minimum metal layer name
+                                       # for promoting macro pins
+                                       # (string, default=31)
+-restrict_boundary_macro_distance <distanceInMicrons>
+                                       # This option blocks automatic pin
+                                       # assignment, from putting pins on the
+                                       # part of partition boundary facing
+                                       # block on layers with OBS, in the
+                                       # places where channel width between
+                                       # partition boundary and block is less
+                                       # than the value specified. For channel
+                                       # width below specified value: OBS area
+                                       # on the layer, channel length and
+                                       # channel width considered to allow
+                                       # suitable number of pins on boundary
+                                       # facing this channel.
+                                       # (float, default=30, min=0, max=100)
+-strict_abutment {true|false}          # To relax abutment violations, for
+                                       # placing multi partition pin of a net
+                                       # and non neighbor pins of a net on
+                                       # abutted edges (bool, default=true)
+<CMD> assignIoPins
+#% Begin assignIoPins (date=11/09 15:02:09, mem=1071.7M)
+Starting IO pin assignment...
+The design is routed. Using routing cross-point as seed point for pin assignment.
+Completed IO pin assignment.
+#% End assignIoPins (date=11/09 15:02:09, total cpu=0:00:00.0, real=0:00:00.0, peak res=1075.0M, current mem=1075.0M)
+<CMD> checkPinAssignment -report_violating_pin -outFile reports/pin_assignment2.rpt
+#% Begin checkPinAssignment (date=11/09 15:02:13, mem=1075.0M)
+Checking pins of top cell riscv_core ... completed
+
+============================================================================================================================
+                                                 checkPinAssignment Summary
+============================================================================================================================
+Partition    | pads  | pins   | legal  | illegal | internal | internal illegal | FT     | FT illegal | constant | unplaced |
+============================================================================================================================
+riscv_core   |     0 |    169 |    169 |       0 |        0 |                0 |      0 |          0 |        0 |        0 |
+============================================================================================================================
+TOTAL        |     0 |    169 |    169 |       0 |        0 |                0 |      0 |          0 |        0 |        0 |
+============================================================================================================================
+#% End checkPinAssignment (date=11/09 15:02:13, total cpu=0:00:00.0, real=0:00:00.0, peak res=1075.0M, current mem=1075.0M)
+<CMD> zoomBox 121.56900 122.88150 129.14500 126.76300
+<CMD> zoomBox 114.93050 120.71050 132.00750 129.45950
+<CMD> zoomBox 99.96900 115.81750 138.45800 135.53650
+<CMD> zoomBox 66.25000 104.79050 152.99550 149.23250
+<CMD> zoomBox 42.96900 97.17700 163.03250 158.68900
+<CMD> zoomBox -9.74500 79.93850 185.76000 180.10100
+<CMD> zoomBox -62.21400 62.77950 208.38250 201.41350
+<CMD> zoomBox -134.83550 39.03050 239.69350 230.91200
+<CMD> zoomBox -181.01800 23.92800 259.60500 249.67100
+<CMD> zoomBox -114.35750 69.62950 156.24050 208.26400
+<CMD> zoomBox -63.56950 104.31800 77.68500 176.68650
+<CMD> zoomBox -36.04250 121.24800 37.69350 159.02500
+<CMD> zoomBox -27.70050 126.37900 25.57400 153.67300
+<CMD> zoomBox -54.93200 109.63000 65.13600 171.14400
+<CMD> zoomBox -85.69000 90.71250 109.82100 190.87800
+<CMD> zoomBox -135.92250 60.05600 182.43600 223.15950
+<CMD> zoomBox -350.90700 -71.14800 493.21400 361.31800
+<CMD> zoomBox -567.46400 -203.82500 807.04600 500.37350
+<CMD> zoomBox -340.16750 -92.35600 652.91600 416.42750
+<CMD> zoomBox -238.58550 -55.73350 478.91700 311.86250
+<CMD> zoomBox -138.01400 -6.40600 380.38150 259.18200
+<CMD> fit
+<CMD> zoomBox -99.04650 35.65150 258.86550 219.01950
+<CMD> zoomBox -52.13700 80.40100 134.69650 176.12100
+<CMD> zoomBox -33.17150 100.58150 81.56850 159.36600
+<CMD> zoomBox -21.57150 113.43950 48.89350 149.54050
+<CMD> checkPlace checkplace_afterpins.rpt
+Begin checking placement ... (start mem=1352.8M, init mem=1368.8M)
+*info: Placed = 4495          
+*info: Unplaced = 0           
+Placement Density:59.82%(41246/68954)
+Placement Density (including fixed std cells):59.82%(41246/68954)
+Finished checkPlace (total: cpu=0:00:00.1, real=0:00:00.0; vio checks: cpu=0:00:00.1, real=0:00:00.0; mem=1368.8M)
+<CMD> help timeDesign
+
+Usage: timeDesign [-help] [-drvReports] [-expandReg2Reg] [-expandedViews]
+                  [-hold] [-idealClock] [-numPaths <integer>] [-outDir <string>]
+                  [-pathreports] [-prefix <string>] [-proto] [-reportOnly]
+                  [-slackReports] [-timingDebugReport] [-useTransitionFiles] [ -prePlace | -preCTS | -postCTS | -postRoute ]
+
+-help                       # Prints out the command usage
+-drvReports                 # Generate DRV Report option  (bool, optional)
+-expandReg2Reg              # Expand reg2reg PathGroup option  (bool, optional)
+-expandedViews              # Expand View option  (bool, optional)
+-hold                       # Hold Timing Report option  (bool, optional)
+-idealClock                 # Ideal Clock option  (bool, optional)
+-numPaths <integer>         # Number of Path option  (int, optional)
+-outDir <string>            # Output Directory option  (string, optional)
+-pathreports                # Generate Path Report option  (bool, optional)
+-postCTS                    # postCTS option  (bool, optional)
+-postRoute                  # postRoute option  (bool, optional)
+-preCTS                     # preCTS option  (bool, optional)
+-prePlace                   # prePlace option (bool, optional)
+-prefix <string>            # File Name Prefix option  (string, optional)
+-proto                      # to support flexmodel  (bool, optional)
+-reportOnly                 # reportOnly option  (bool, optional)
+-slackReports               # Generate Slack Report option  (bool, optional)
+-timingDebugReport          # Timing Debug Report option  (bool, optional)
+-useTransitionFiles         # Use Transistion Files option  (bool, optional)
+
+
+<CMD> help ccopt_design
+
+Usage: ccopt_design [-help] [-check_prerequisites] [-ckSpec] [-cts]
+                    [-expandedViews] [-outDir <string>] [-prefix <string>]
+                    [-timing_debug_report]
+
+-help                               # Prints out the command usage
+-check_prerequisites                # Only check prerequisites, with no changes
+                                    # made to the design (bool, optional)
+-ckSpec                             # run design using edi cts spec
+                                    # (bool, optional)
+-cts                                # run design using icts (bool, optional)
+-expandedViews                      # expandedViews option (bool, optional)
+-outDir <string>                    # output directory (string, optional)
+-prefix <string>                    # File Name Prefix option (native only)
+                                    # (string, optional)
+-timing_debug_report                # Generate timing debug report
+                                    # (bool, optional)
+
+
+<CMD> help create_ccopt_clock_tree_spec
+
+Usage: create_ccopt_clock_tree_spec [-help] [{-file <filename>} ] [{-file <filename>} [-from_fects_spec ]] [-from_fects_spec | -keep_all_sdc_clocks ] [-from_fects_spec | -views <analysis_view>+] [-from_fects_spec ] [ -file <filename> ]
+
+-help                          # Prints out the command usage
+-file <filename>               # write clock tree specification script file
+                               # (string, optional)
+-from_fects_spec               # translate FE-CTS spec to CCOPT spec 
+                               # (bool, optional)
+-keep_all_sdc_clocks           # keep clocks and clock trees in 1:1
+                               # correspondence if possible (bool, optional)
+-views <analysis_view>+        # Restricts the report to the delay corners
+                               # associated with the specified views
+                               # ((analysis_view)+, optional)
+
+
+<CMD> saveDesign riscv_core_pins.enc
+#% Begin save design ... (date=11/09 15:04:56, mem=1076.0M)
+% Begin Save ccopt configuration ... (date=11/09 15:04:56, mem=1076.0M)
+% End Save ccopt configuration ... (date=11/09 15:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1076.2M, current mem=1076.2M)
+% Begin Save netlist data ... (date=11/09 15:04:56, mem=1076.2M)
+Writing Binary DB to riscv_core_pins.enc.dat/riscv_core.v.bin in single-threaded mode...
+% End Save netlist data ... (date=11/09 15:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1076.2M, current mem=1076.2M)
+Saving symbol-table file ...
+Saving congestion map file riscv_core_pins.enc.dat/riscv_core.route.congmap.gz ...
+% Begin Save AAE data ... (date=11/09 15:04:56, mem=1076.3M)
+Saving AAE Data ...
+% End Save AAE data ... (date=11/09 15:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1076.3M, current mem=1076.3M)
+Saving preference file riscv_core_pins.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=11/09 15:04:56, mem=1076.6M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=11/09 15:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1076.6M, current mem=1076.6M)
+Saving PG file riscv_core_pins.enc.dat/riscv_core.pg.gz, version#2, (Created by Innovus v20.14-s095_1 on Mon Nov  9 15:04:56 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1357.3M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=11/09 15:04:56, mem=1076.6M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=11/09 15:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1076.6M, current mem=1076.6M)
+% Begin Save routing data ... (date=11/09 15:04:56, mem=1076.6M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1357.3M) ***
+% End Save routing data ... (date=11/09 15:04:56, total cpu=0:00:00.0, real=0:00:01.0, peak res=1076.8M, current mem=1076.8M)
+Saving property file riscv_core_pins.enc.dat/riscv_core.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1360.3M) ***
+% Begin Save power constraints data ... (date=11/09 15:04:57, mem=1076.8M)
+% End Save power constraints data ... (date=11/09 15:04:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=1076.8M, current mem=1076.8M)
+rc_typ
+Generated self-contained design riscv_core_pins.enc.dat
+#% End save design ... (date=11/09 15:04:57, total cpu=0:00:00.4, real=0:00:01.0, peak res=1077.5M, current mem=1077.5M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> timeDesign -preCTS -prefix preCTS_setup -outDir reports
+AAE DB initialization (MEM=1358.32 CPU=0:00:00.0 REAL=0:00:00.0) 
+*** timeDesign #1 [begin] : totSession cpu/real = 0:03:22.8/0:23:50.0 (0.1), mem = 1358.3M
+Setting timing_disable_library_data_to_data_checks to 'true'.
+Setting timing_disable_user_data_to_data_checks to 'true'.
+Start to check current routing status for nets...
+All nets will be re-routed.
+End to check current routing status for nets (mem=1358.3M)
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+[NR-eGR] Started Early Global Route kernel ( Curr Mem: 1358.32 MB )
+[NR-eGR] Track table information for default rule: 
+[NR-eGR] Metal1 has no routable track
+[NR-eGR] Metal2 has single uniform track structure
+[NR-eGR] Metal3 has single uniform track structure
+[NR-eGR] Metal4 has single uniform track structure
+[NR-eGR] Metal5 has single uniform track structure
+[NR-eGR] Metal6 has single uniform track structure
+[NR-eGR] Metal7 has single uniform track structure
+[NR-eGR] Metal8 has single uniform track structure
+[NR-eGR] Metal9 has single uniform track structure
+[NR-eGR] Read 214 PG shapes
+[NR-eGR] #Routing Blockages  : 0
+[NR-eGR] #Instance Blockages : 0
+[NR-eGR] #PG Blockages       : 214
+[NR-eGR] #Halo Blockages     : 0
+[NR-eGR] #Boundary Blockages : 0
+[NR-eGR] Num Prerouted Nets = 0  Num Prerouted Wires = 0
+[NR-eGR] Read numTotalNets=4598  numIgnoredNets=0
+[NR-eGR] There are 1 clock nets ( 0 with NDR ).
+[NR-eGR] ============ Routing rule table ============
+[NR-eGR] Rule id: 0  Nets: 4598 
+[NR-eGR] ========================================
+[NR-eGR] 
+[NR-eGR] Layer group 1: route 4598 net(s) in layer range [2, 9]
+[NR-eGR] Early Global Route overflow of layer group 1: 0.00% H + 0.00% V. EstWL: 1.781455e+05um
+[NR-eGR] Congestion Analysis By layer: (blocked Gcells are excluded) 
+[NR-eGR]                        OverCon            
+[NR-eGR]                         #Gcell     %Gcell
+[NR-eGR]       Layer                (0)    OverCon 
+[NR-eGR] ----------------------------------------------
+[NR-eGR]  Metal1  (1)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal2  (2)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal3  (3)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal4  (4)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal5  (5)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal6  (6)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal7  (7)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal8  (8)         0( 0.00%)   ( 0.00%) 
+[NR-eGR]  Metal9  (9)         0( 0.00%)   ( 0.00%) 
+[NR-eGR] ----------------------------------------------
+[NR-eGR] Total                0( 0.00%)   ( 0.00%) 
+[NR-eGR] 
+[NR-eGR] Overflow after Early Global Route (GR compatible) 0.00% H + 0.00% V
+[NR-eGR] Overflow after Early Global Route 0.00% H + 0.00% V
+[NR-eGR] Started Export DB wires ( Curr Mem: 1360.79 MB )
+[NR-eGR] Started Export all nets ( Curr Mem: 1360.79 MB )
+[NR-eGR] Finished Export all nets ( CPU: 0.02 sec, Real: 0.02 sec, Curr Mem: 1360.79 MB )
+[NR-eGR] Started Set wire vias ( Curr Mem: 1360.79 MB )
+[NR-eGR] Finished Set wire vias ( CPU: 0.00 sec, Real: 0.00 sec, Curr Mem: 1360.79 MB )
+[NR-eGR] Finished Export DB wires ( CPU: 0.02 sec, Real: 0.02 sec, Curr Mem: 1360.79 MB )
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Metal1  (1F) length: 0.000000e+00um, number of vias: 20174
+[NR-eGR] Metal2  (2V) length: 6.795038e+04um, number of vias: 31907
+[NR-eGR] Metal3  (3H) length: 7.735808e+04um, number of vias: 2569
+[NR-eGR] Metal4  (4V) length: 2.718204e+04um, number of vias: 565
+[NR-eGR] Metal5  (5H) length: 1.106669e+04um, number of vias: 42
+[NR-eGR] Metal6  (6V) length: 2.006800e+02um, number of vias: 24
+[NR-eGR] Metal7  (7H) length: 9.487350e+02um, number of vias: 8
+[NR-eGR] Metal8  (8V) length: 8.700000e-01um, number of vias: 4
+[NR-eGR] Metal9  (9H) length: 5.800000e-01um, number of vias: 0
+[NR-eGR] Total length: 1.847081e+05um, number of vias: 55293
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Total eGR-routed clock nets wire length: 5.438805e+03um 
+[NR-eGR] --------------------------------------------------------------------------
+[NR-eGR] Finished Early Global Route kernel ( CPU: 0.20 sec, Real: 0.21 sec, Curr Mem: 1360.79 MB )
+Extraction called for design 'riscv_core' of instances=4495 and nets=4602 using extraction engine 'preRoute' .
+**WARN: (IMPEXT-3530):	The process node is not set. Use the command setDesignMode -process <process node> prior to extraction for maximum accuracy and optimal automatic threshold setting.
+Type 'man IMPEXT-3530' for more detail.
+PreRoute RC Extraction called for design riscv_core.
+RC Extraction called in multi-corner(1) mode.
+RCMode: PreRoute
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+PreRoute extraction is honoring NDR/Shielding/ExtraSpace for clock nets.
+Using capacitance table file ...
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner capacitance tables ... 
+Initializing multi-corner resistance tables ...
+PreRoute RC Extraction DONE (CPU Time: 0:00:00.1  Real Time: 0:00:00.0  MEM: 1358.789M)
+Starting delay calculation for Setup views
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: riscv_core
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=1372.61)
+Total number of fetched objects 4598
+End delay calculation. (MEM=1426.89 CPU=0:00:00.7 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=1399.82 CPU=0:00:00.9 REAL=0:00:01.0)
+*** Done Building Timing Graph (cpu=0:00:01.0 real=0:00:01.0 totSessionCpu=0:03:24 mem=1399.8M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ func_max 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -12.485 | -9.474  | -12.485 |
+|           TNS (ns):|-12498.9 | -9039.3 |-12498.9 |
+|    Violating Paths:|  1060   |  1023   |  1060   |
+|          All Paths:|  3111   |  2016   |  2119   |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |     80 (80)      |   -0.335   |     80 (80)      |
+|   max_tran     |      0 (0)       |   0.000    |      0 (0)       |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 59.817%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Reported timing to dir reports
+Total CPU time: 2.07 sec
+Total Real time: 4.0 sec
+Total Memory Usage: 1370.078125 Mbytes
+*** timeDesign #1 [finish] : cpu/real = 0:00:02.1/0:00:03.0 (0.7), totSession cpu/real = 0:03:24.9/0:23:53.0 (0.1), mem = 1370.1M
+<CMD> timeDesign -preCTS -hold -prefix preCTS_hold -outDir reports
+*** timeDesign #2 [begin] : totSession cpu/real = 0:03:24.9/0:23:53.0 (0.1), mem = 1370.1M
+Start to check current routing status for nets...
+All nets are already routed correctly.
+End to check current routing status for nets (mem=1348.6M)
+Starting delay calculation for Hold views
+#################################################################################
+# Design Stage: PreRoute
+# Design Name: riscv_core
+# Design Mode: 90nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Calculate delays in BcWc mode...
+Start delay calculation (fullDC) (1 T). (MEM=1374.1)
+*** Calculating scaling factor for libs_min libraries using the default operating condition of each library.
+Total number of fetched objects 4598
+End delay calculation. (MEM=1401.3 CPU=0:00:00.6 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=1401.3 CPU=0:00:00.8 REAL=0:00:01.0)
+Turning on fast DC mode.
+*** Done Building Timing Graph (cpu=0:00:00.9 real=0:00:01.0 totSessionCpu=0:03:26 mem=1401.3M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Hold views included:
+ func_min 
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):| -0.116  | -0.116  |  1.822  |
+|           TNS (ns):|-117.163 |-117.163 |  0.000  |
+|    Violating Paths:|  1024   |  1024   |    0    |
+|          All Paths:|  3111   |  2016   |  2119   |
++--------------------+---------+---------+---------+
+
+Density: 59.817%
+Routing Overflow: 0.00% H and 0.00% V
+------------------------------------------------------------------
+Reported timing to dir reports
+Total CPU time: 1.39 sec
+Total Real time: 1.0 sec
+Total Memory Usage: 1335.78125 Mbytes
+*** timeDesign #2 [finish] : cpu/real = 0:00:01.4/0:00:01.4 (1.0), totSession cpu/real = 0:03:26.3/0:23:54.4 (0.1), mem = 1335.8M
+<CMD> ccopt_design -check_prerequisites
+#% Begin ccopt_design (date=11/09 15:05:06, mem=1089.9M)
+Turning off fast DC mode.
+*** ccopt_design #1 [begin] : totSession cpu/real = 0:03:26.5/0:23:56.2 (0.1), mem = 1335.8M
+Runtime...
+**INFO: User's settings:
+setNanoRouteMode -extractThirdPartyCompatible  false
+setExtractRCMode -engine                       preRoute
+setDelayCalMode -enable_high_fanout            true
+setDelayCalMode -eng_copyNetPropToNewNet       true
+setDelayCalMode -engine                        aae
+setDelayCalMode -ignoreNetLoad                 false
+setDelayCalMode -socv_accuracy_mode            low
+setOptMode -preserveAllSequential              true
+
+(ccopt_design): CTS Engine: auto. Used Spec: CCOPT spec from create_ccopt_clock_tree_spec.
+(ccopt_design): create_ccopt_clock_tree_spec
+Creating clock tree spec for modes (timing configs): func
+extract_clock_generator_skew_groups=true: create_ccopt_clock_tree_spec will generate skew groups with a name prefix of "_clock_gen" to balance clock generator connected flops with the clock generator they drive.
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Ignoring AAE DB Resetting ...
+Analyzing clock structure...
+Analyzing clock structure done.
+Reset timing graph...
+Ignoring AAE DB Resetting ...
+Reset timing graph done.
+Extracting original clock gating for clk...
+  clock_tree clk contains 1024 sinks and 0 clock gates.
+  Extraction for clk complete.
+Extracting original clock gating for clk done.
+The skew group clk/func was created. It contains 1024 sinks and 1 sources.
+Checking clock tree convergence...
+Checking clock tree convergence done.
+Placement constraints of type 'region' or 'fence' will not be downgraded to 'guide' because the property change_fences_to_guides has been set to false.
+Set place::cacheFPlanSiteMark to 1
+'setDesignMode -flowEffort standard' => 'setOptMode -usefulSkewCCOpt standard' 
+Using CCOpt effort standard.
+CCOpt::Phase::Initialization...
+Check Prerequisites...
+Leaving CCOpt scope - CheckPlace...
+Begin checking placement ... (start mem=1352.9M, init mem=1384.9M)
+*info: Placed = 4495          
+*info: Unplaced = 0           
+Placement Density:59.82%(41246/68954)
+Placement Density (including fixed std cells):59.82%(41246/68954)
+Finished checkPlace (total: cpu=0:00:00.0, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=1384.9M)
+Leaving CCOpt scope - CheckPlace done. (took cpu=0:00:00.0 real=0:00:00.0)
+Validating CTS configuration...
+Checking module port directions...
+Checking module port directions done. (took cpu=0:00:00.0 real=0:00:00.0)
+Non-default CCOpt properties:
+route_type is set for at least one object
+target_max_trans_sdc is set for at least one object
+Using cell based legalization.
+Initializing placement interface...
+  Use check_library -place or consult logv if problems occur.
+  Leaving CCOpt scope - Initializing placement interface...
+  Leaving CCOpt scope - Initializing placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+Initializing placement interface done.
+Leaving CCOpt scope - Cleaning up placement interface...
+Leaving CCOpt scope - Cleaning up placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+Leaving CCOpt scope - Initializing placement interface...
+Leaving CCOpt scope - Initializing placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+Route type trimming info:
+  No route type modifications were made.
+Found no blackbox sink pins.
+**WARN: (IMPCCOPT-1183):	The library has no usable balanced buffers for power domain auto-default, while balancing clock_tree clk. If this is not intended behavior, you can specify a list of lib_cells to use with the buffer_cells property.
+**WARN: (IMPCCOPT-1184):	The library has no usable balanced inverters for power domain auto-default, while balancing clock_tree clk. If this is not intended behavior, you can specify a list of lib_cells to use with the inverter_cells property.
+**ERROR: (IMPCCOPT-1135):	CTS found neither inverters nor buffers while balancing clock_tree clk. CTS cannot continue.
+Clock tree balancer configuration for clock_tree clk:
+Non-default CCOpt properties:
+  route_type (leaf): default_route_type_leaf (default: default)
+  route_type (trunk): default_route_type_nonleaf (default: default)
+  route_type (top): default_route_type_nonleaf (default: default)
+
+
+Logic Sizing Table:
+
+----------------------------------------------------------
+Cell    Instance count    Source    Eligible library cells
+----------------------------------------------------------
+  (empty table)
+----------------------------------------------------------
+
+
+Clock tree balancer configuration for skew_group clk/func:
+  Sources:                     pin clk
+  Total number of sinks:       1024
+  Delay constrained sinks:     1024
+  Non-leaf sinks:              0
+  Ignore pins:                 0
+ Timing corner dc_max:setup.late:
+  Skew target:                 0.000ns
+Primary reporting skew groups are:
+skew_group clk/func with 1024 clock sinks
+
+Clock DAG stats initial state:
+  cell counts      : b=0, i=0, icg=0, nicg=0, l=0, total=0
+  misc counts      : r=1, pp=0
+  cell areas       : b=0.000um^2, i=0.000um^2, icg=0.000um^2, nicg=0.000um^2, l=0.000um^2, total=0.000um^2
+  hp wire lengths  : top=0.000um, trunk=0.000um, leaf=0.000um, total=0.000um
+No ideal or dont_touch nets found in the clock tree
+No dont_touch hnets found in the clock tree
+No dont_touch hpins found in the clock network.
+Checking for illegal sizes of clock logic instances...
+Checking for illegal sizes of clock logic instances done. (took cpu=0:00:00.0 real=0:00:00.0)
+Validating CTS configuration done. (took cpu=0:00:00.1 real=0:00:00.3)
+
+CCOpt configuration status: cannot run ccopt_design.
+Check the log for details of problem(s) found:
+
+---------------------------------------------------
+Design configuration problems
+---------------------------------------------------
+One or more clock trees have configuration problems
+---------------------------------------------------
+
+Clock tree configuration problems:
+
+------------------------------------------------
+Clock tree    Problem
+------------------------------------------------
+clk           Could not determine drivers to use
+------------------------------------------------
+
+
+Check Prerequisites done. (took cpu=0:00:00.1 real=0:00:00.4)
+CCOpt::Phase::Initialization done. (took cpu=0:00:00.1 real=0:00:00.4)
+Leaving CCOpt scope - Cleaning up placement interface...
+Leaving CCOpt scope - Cleaning up placement interface done. (took cpu=0:00:00.0 real=0:00:00.0)
+**ERROR: (IMPCCOPT-2196):	Cannot run ccopt_design because the command prerequisites were not met. Review the previous error messages for more details about the failure.
+Set place::cacheFPlanSiteMark to 0
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPCCOPT-1135        1  CTS found neither inverters nor buffers ...
+ERROR     IMPCCOPT-2196        1  Cannot run ccopt_design because the comm...
+WARNING   IMPCCOPT-1183        1  The library has no usable balanced %ss f...
+WARNING   IMPCCOPT-1184        1  The library has no usable balanced %ss f...
+*** Message Summary: 2 warning(s), 2 error(s)
+
+*** ccopt_design #1 [finish] : cpu/real = 0:00:00.5/0:00:00.8 (0.6), totSession cpu/real = 0:03:27.0/0:23:57.1 (0.1), mem = 1366.9M
+#% End ccopt_design (date=11/09 15:05:07, total cpu=0:00:00.5, real=0:00:01.0, peak res=1103.4M, current mem=1103.4M)
+
+<CMD> zoomBox -56.67500 98.33150 78.31400 167.49000
+<CMD> zoomBox -74.75850 86.88700 112.07750 182.60800
+<CMD> zoomBox -86.00000 79.59100 133.80700 192.20400
+<CMD> zoomBox -150.87200 32.02600 270.20800 247.75650
+<CMD> zoomBox -236.14800 -30.49900 449.51000 320.78200
+<CMD> zoomBox -16.01350 57.79150 341.90550 241.16300
+<CMD> zoomBox 98.89900 103.87950 285.73500 199.60050
+<CMD> zoomBox 169.69300 124.61850 267.22250 174.58550
+<CMD> zoomBox 207.67750 135.46750 258.58850 161.55050
+<CMD> zoomBox 227.50550 141.13050 254.08150 154.74600
+<CMD> zoomBox 237.85550 144.08650 251.72850 151.19400
+<CMD> zoomBox 235.86100 143.51700 252.18200 151.87850
+<CMD> zoomBox 233.51450 142.84700 252.71550 152.68400
+<CMD> zoomBox 230.75350 142.05850 253.34300 153.63150
+<CMD> zoomBox 223.68400 140.03900 254.95000 156.05750
+<CMD> zoomBox 213.89900 137.24450 257.17400 159.41550
+<CMD> zoomBox 207.67650 135.46750 258.58850 161.55100
+<CMD> zoomBox 200.35600 133.37650 260.25250 164.06300
+<CMD> zoomBox 191.74350 130.91650 262.21000 167.01850
+<CMD> zoomBox 181.61100 128.02250 264.51300 170.49550
+<CMD> zoomBox 169.69100 124.61800 267.22250 174.58600
+<CMD> zoomBox 155.66700 120.61250 270.41000 179.39850
+<CMD> zoomBox 139.16800 115.90050 274.16000 185.06050
+<CMD> zoomBox 119.75800 110.35700 278.57200 191.72150
+<CMD> zoomBox 96.92250 103.83500 283.76250 199.55800
+<CMD> zoomBox 38.45100 87.13500 297.05350 219.62400
+<CMD> zoomBox -42.47850 64.02100 315.44900 247.39700
+<CMD> zoomBox -93.94400 49.32200 327.14750 265.05850
+<CMD> zoomBox -154.49150 32.02900 340.91050 285.83700
+<CMD> zoomBox -225.72400 11.68450 357.10200 310.28200
+<CMD> zoomBox -309.52700 -12.25050 376.15100 339.04100
+<CMD> pan 17.72950 271.71300
+<CMD> fit
+<CMD> help set_ccopt_property
+
+Usage: set_ccopt_property [-help] <name> <value> [-analysis_view <name>]
+                          [-cell <name>] [-clock_spine <name>]
+                          [-clock_tree <name>] [-clock_tree_source_group <name>]
+                          [-constraint_mode <name>] [-delay_corner <name>]
+                          [-flexible_htree <name>] [-help <name>] [-inst <name>]
+                          [-lib_pin <name>] [-net <name>] [-net_type <name>]
+                          [-pin <name>] [-power_domain <name>]
+                          [-preferred_cell_stripe <name>] [-skew_group <name>] [ -early  | -late  ] [ -rise  | -fall  ] [ -min  | -max  ]
+
+-help                               # Prints out the command usage
+<name>                              # name of the property to set
+                                    # (string, required)
+<value>                             # a new value to which to set the property
+                                    # (string, required)
+-analysis_view <name>               # the property applies to analysis_view
+                                    # (string, optional)
+-cell <name>                        # the property applies to library cell
+                                    # (string, optional)
+-clock_spine <name>                 # the property applies to clock spine
+                                    # (string, optional)
+-clock_tree <name>                  # the property applies to clock tree
+                                    # (string, optional)
+-clock_tree_source_group <name>     # the property applies to clock tree source
+                                    # group (string, optional)
+-constraint_mode <name>             # the property applies to constraint mode
+                                    # (string, optional)
+-delay_corner <name>                # the property applies to delay corner
+                                    # (string, optional)
+-early                              # the property applies to early signal
+                                    # (bool, optional)
+-fall                               # the property applies to fall signal
+                                    # (bool, optional)
+-flexible_htree <name>              # the property applies to flexible H-tree
+                                    # (string, optional)
+-help <name>                        # will display help for the named property,
+                                    # or a list of property names for wildcards
+                                    # (string, optional)
+-inst <name>                        # the property applies to instance
+                                    # (string, optional)
+-late                               # the property applies to late signal
+                                    # (bool, optional)
+-lib_pin <name>                     # the property applies to library pin
+                                    # (string, optional)
+-max                                # the property applies to specify the
+                                    # maximum value (bool, optional)
+-min                                # the property applies to specify the
+                                    # minimum value (bool, optional)
+-net <name>                         # the property applies to net level
+                                    # (string, optional)
+-net_type <name>                    # the property applies to net type
+                                    # (string, optional)
+-pin <name>                         # the property applies to pin
+                                    # (string, optional)
+-power_domain <name>                # the property applies to power domain
+                                    # (string, optional)
+-preferred_cell_stripe <name>       # the property applies to preferred cell
+                                    # stripe (string, optional)
+-rise                               # the property applies to rise signal
+                                    # (bool, optional)
+-skew_group <name>                  # the property applies to skew group
+                                    # (string, optional)
+
+
+<CMD> help get_ccopt_property
+
+Usage: get_ccopt_property [-help] <name> [-analysis_view <name>] [-cell <name>]
+                          [-clock_spine <name>] [-clock_tree <name>]
+                          [-clock_tree_source_group <name>]
+                          [-constraint_mode <name>] [-delay_corner <name>]
+                          [-flexible_htree <name>] [-help <name>] [-inst <name>]
+                          [-lib_pin <name>] [-list] [-net <name>]
+                          [-net_type <name>] [-pin <name>]
+                          [-power_domain <name>] [-preferred_cell_stripe <name>]
+                          [-skew_group <name>] [ -early  | -late  ] [ -rise  | -fall  ] [ -min  | -max  ]
+
+-help                               # Prints out the command usage
+<name>                              # name of the property to get
+                                    # (string, required)
+-analysis_view <name>               # the property applies to analysis_view
+                                    # (string, optional)
+-cell <name>                        # the property applies to library cell
+                                    # (string, optional)
+-clock_spine <name>                 # the property applies to clock spine
+                                    # (string, optional)
+-clock_tree <name>                  # the property applies to clock tree
+                                    # (string, optional)
+-clock_tree_source_group <name>     # the property applies to clock tree source
+                                    # group (string, optional)
+-constraint_mode <name>             # the property applies to constraint mode
+                                    # (string, optional)
+-delay_corner <name>                # the property applies to delay corner
+                                    # (string, optional)
+-early                              # the property applies to early signal
+                                    # (bool, optional)
+-fall                               # the property applies to fall signal
+                                    # (bool, optional)
+-flexible_htree <name>              # the property applies to flexible H-tree
+                                    # (string, optional)
+-help <name>                        # will display help for the named property,
+                                    # or a list of property names for wildcards
+                                    # (string, optional)
+-inst <name>                        # the property applies to instance
+                                    # (string, optional)
+-late                               # the property applies to late signal
+                                    # (bool, optional)
+-lib_pin <name>                     # the property applies to library pin
+                                    # (string, optional)
+-list                               # will display property values as a list
+                                    # (bool, optional)
+-max                                # the property applies to specify the
+                                    # maximum value (bool, optional)
+-min                                # the property applies to specify the
+                                    # minimum value (bool, optional)
+-net <name>                         # the property applies to net level
+                                    # (string, optional)
+-net_type <name>                    # the property applies to net type
+                                    # (string, optional)
+-pin <name>                         # the property applies to pin
+                                    # (string, optional)
+-power_domain <name>                # the property applies to power domain
+                                    # (string, optional)
+-preferred_cell_stripe <name>       # the property applies to preferred cell
+                                    # stripe (string, optional)
+-rise                               # the property applies to rise signal
+                                    # (bool, optional)
+-skew_group <name>                  # the property applies to skew group
+                                    # (string, optional)
+
+
+<CMD> help setDesignMode
+
+Usage: setDesignMode [-help] [-reset] [-addPhysicalCell {hier|flat}]
+                     [-bottomRoutingLayer <layer>]
+                     [-congEffort {low|medium|high|auto}]
+                     [-dual_rail_via_pitch <min_via_pitch> <min_filler_via_pitch> <cell_boundary_spacing>]
+                     [-earlyClockFlow {true|false}] [-expressRoute {true|false}]
+                     [-flowEffort {express|standard|extreme}]
+                     [-ignore_followpin_vias {true|false}]
+                     [-node {N12|N10|N7|N7Plus|N6|N5|N5PlusPlus|N4|N3|N2|S11|S10|S8|S7|S5|S4|S3|G7|G5|ICF|I7|I5|P1278|P1280|C12|C7|unspecified}]
+                     [-pessimisticMode {true|false}]
+                     [-powerEffort {none|low|high}] [-process <integer>]
+                     [-slackWeighting {unityWeighting|viewBasedWeighting}]
+                     [-topRoutingLayer <layer>] [-trim_grid_group <group_name>]
+
+-help                                   # Prints out the command usage
+-reset                                  # Resets all or specified options to default value
+-addPhysicalCell {hier|flat}            # Add physical cells into hierarchical
+                                        # modules, or as top level cells (flat)
+                                        # (enums={hier flat}, default=hier)
+-bottomRoutingLayer <layer>             # specify the lowest lef layer name for
+                                        # global and detail routing
+                                        # (string, default="")
+-congEffort {low|medium|high|auto}      # Specify congestion effort level
+                                        # (enums={low medium high auto}, default=auto)
+-dual_rail_via_pitch <min_via_pitch> <min_filler_via_pitch> <cell_boundary_spacing>
+                                        # Min stacked-via pitch for dual
+                                        # std-cell power-rails on first and
+                                        # third routing layers. Space separated
+                                        # min stacked-via pitch for dual
+                                        # std-cell power-rails on first and
+                                        # third routing layers.
+                                        # (string, default="")
+-earlyClockFlow {true|false}            # Enable early clock flow
+                                        # (bool, default=false)
+-expressRoute {true|false}              # With "-flowEffort express", should
+                                        # routing-stage be forced.
+                                        # (bool, default=false)
+-flowEffort {express|standard|extreme}  # Specify flow effort level
+                                        # (enums={express standard extreme}, default=standard)
+-ignore_followpin_vias {true|false}     # if true, ignore followpin vias during
+                                        # detailed placement, optimization and
+                                        # routing. (bool, default=false)
+-node {N12|N10|N7|N7Plus|N6|N5|N5PlusPlus|N4|N3|N2|S11|S10|S8|S7|S5|S4|S3|G7|G5|ICF|I7|I5|P1278|P1280|C12|C7|unspecified}
+                                        # set design tech node (enums={N12 N10 N7 N7Plus N6 N5 N5PlusPlus N4 N3 N2 S11 S10 S8 S7 S5 S4 S3 G7 G5 ICF I7 I5 P1278 P1280 C12 C7 unspecified}, default=unspecified)
+-pessimisticMode {true|false}           # Enable pessimistic mode
+                                        # (enums={true false}, default=false)
+-powerEffort {none|low|high}            # Specify power effort level
+                                        # (enums={none low high}, default=none)
+-process <integer>                      # Process technology
+                                        # (int, default=90, min=2, max=250)
+-slackWeighting {unityWeighting|viewBasedWeighting}
+                                        # Specify slack weighting to be used in
+                                        # implementation flow
+                                        # (enums={unityWeighting viewBasedWeighting}, default=unityWeighting)
+-topRoutingLayer <layer>                # specify the highest lef layer name
+                                        # for global and detail routing
+                                        # (string, default="")
+-trim_grid_group <group_name>           # Specifies the GROUP name of which set
+                                        # of trim metal grid to be used for
+                                        # placement and routing. See the LEF
+                                        # documentation on the TRIMMETALTRACK
+                                        # keyword for more details.
+                                        # (string, default="")
+<CMD> get_ccopt_property buffer_cells
+<CMD> get_ccopt_property inverter_cells
+<CMD> set_ccopt_property -help buffer_cells
+Usage: set_ccopt_property buffer_cells <value>:
+Specifies the buffer cells for CTS. If none are specified CCOpt will choose buffers from the libraries.
+Cell names may be specified as a Tcl list of names, or as a Tcl list of patterns to be expanded to match names. 
+
+If set explicitly, CCOpt will ignore any dont_use settings for the cells specified. 
+
+Different buffer cells may be specified for any combination of clock tree and power domain.
+
+To use different buffers for each net type set the top_buffer_cells and leaf_buffer_cells properties .
+
+Some examples follow:
+
+To specify buffer cells for all clock trees and all power domains:
+
+  set_ccopt_property buffer_cells {bufAX* bufBX*}
+
+To specify buffer cells for a particular clock tree and all power domains:
+
+  set_ccopt_property -clock_tree clk buffer_cells {bufX20 bufX18}
+
+To specify buffer cells for a particular clock tree and power domain:
+  set_ccopt_property -clock_tree clk -power_domain pd  buffer_cells {bufX12 bufX8}
+
+Valid values: a list of library cell names, or a list of patterns to expand to library cell names
+
+Default: {}
+
+Optional applicable arguments: "-clock_tree <name>" and "-power_domain <name>".
+
+
+
+<CMD> set_ccopt_property -help inverter_cells
+Usage: set_ccopt_property inverter_cells <value>:
+Specifies the inverter cells available for CTS. If none are specified CCOpt will choose inverters from the libraries.
+Cell names may be specified as a Tcl list of names, or as a Tcl list of patterns to be expanded to match names. 
+
+If set explicitly, CCOpt will ignore any dont_use settings for the cells specified. 
+
+Different inverter cells may be specified for any combination of clock tree and power domain. 
+
+To use different inverters for each net type set the top_inverter_cells and leaf_inverter_cells properties .
+
+Some examples follow:
+
+To specify inverter cells for all clock trees and all power domains:
+
+  set_ccopt_property inverter_cells {invAX* invBX*}
+
+To specify inverter cells for a particular clock tree and all power domains:
+
+  set_ccopt_property -clock_tree clk inverter_cells {invX20 invX18}
+
+To specify inverter cells for a particular clock tree and power domain:
+  set_ccopt_property -clock_tree clk -power_domain pd  inverter_cells {invX12 invX8}
+
+Valid values: a list of library cell names, or a list of patterns to expand to library cell names
+
+Default: {}
+
+Optional applicable arguments: "-clock_tree <name>" and "-power_domain <name>".
+
+
+
+<CMD> help get_lib_cells
+
+Usage: get_lib_cells [-help] [-filter <expr>] [-nocase] [-quiet] [-regexp] { <pattern_list> | -of_objects <object_list> }
+
+-help                         # Prints out the command usage
+<pattern_list>                # Returns only those libraries in the collection
+                              # whose name matches one or more of the patterns
+                              # specified in the pattern_list argument
+                              # (string, optional)
+-filter <expr>                # Filters the collection with the specified
+                              # expression (string, optional)
+-nocase                       # Pattern matching is not case sensitive
+                              # (bool, optional)
+-of_objects <object_list>     # Creates a collection of all library cells
+                              # associated with the specified library pins
+                              # ,cells or libs (string, optional)
+-quiet                        # Suppresses all error and warning messages
+                              # generated when the get_lib_cells command is run
+                              # (bool, optional)
+-regexp                       # Treats the specified patterns as a regular
+                              # expression patterns (bool, optional)
+
+
+<CMD> help optDesign
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 1105.2M, totSessionCpu=0:04:03 **
+
+Usage: optDesign [-help] [-excludeNets <fileName>] [-expandedViews]
+                 [-idealClock] [-incr] [-noEcoRoute] [-outDir <directoryName>]
+                 [-postCTS] [-postRoute] [-preCTS] [-prefix <fileNamePrefix>]
+                 [-selectedNets <fileName>] [-selectedTerms <fileName>] [-setup]
+                 [-targeted] [-timingDebugReport] [-useTransitionFiles] [-drv ] [ -hold [-holdVioData <fileName>] ]
+
+-help                               # Prints out the command usage
+-drv                                # DRV Fixing option  (bool, optional)
+-excludeNets <fileName>             # List of Nets NOT to optimize 
+                                    # (string, optional)
+-expandedViews                      # expandedViews option  (bool, optional)
+-hold                               # Hold Fixing option  (bool, optional)
+-holdVioData <fileName>             # Dump remaining hold violations data
+                                    # (string, optional)
+-idealClock                         # Ideal Clock option  (bool, optional)
+-incr                               # Incremental optimization 
+                                    # (bool, optional)
+-noEcoRoute                         # No Eco Route with -postRoute 
+                                    # (bool, optional)
+-outDir <directoryName>             # Directory for report files 
+                                    # (string, optional)
+-postCTS                            # postCTS option  (bool, optional)
+-postRoute                          # postRoute option  (bool, optional)
+-preCTS                             # preCTS option  (bool, optional)
+-prefix <fileNamePrefix>            # File Name Prefix option 
+                                    # (string, optional)
+-selectedNets <fileName>            # List of Nets to optimize 
+                                    # (string, optional)
+-selectedTerms <fileName>           # List of Terms to optimize 
+                                    # (string, optional)
+-setup                              # Setup/DRV Fixing option  (bool, optional)
+-targeted                           # Target based optmization option
+                                    # (bool, optional)
+-timingDebugReport                  # generate machine readable timing report
+                                    # (bool, optional)
+-useTransitionFiles                 # Fix max_tran from external file
+                                    # (bool, optional)
+
+
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'BUF'
+**ERROR: (TCLCMD-917):	Cannot find 'library cells' that match 'BUF'
+**WARN: (TCLCMD-513):	The software could not find a matching object of the specified type for the pattern 'INV'
+**ERROR: (TCLCMD-917):	Cannot find 'library cells' that match 'INV'
+<CMD> help get_property
+
+Usage: get_property [-help] <var_name> <property> [-clock <clock_name>]
+                    [-quiet] [-view <view_name>]
+
+-help                   # Prints out the command usage
+<var_name>              # Specifies the single object collection
+                        # (string, required)
+<property>              # Specifies the property to retrieve the value
+                        # (string, required)
+-clock <clock_name>     # Specifies the clock for which to query certain object
+                        # properties (string, optional)
+-quiet                  # Specifies to exit quietly without issuing error
+                        # (bool, optional)
+-view <view_name>       # Specifies the analysis view in which to query the
+                        # object attribute (string, optional)
+
+
+wrong # args: should be "innovus"
+<CMD> optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 1105.2M, totSessionCpu=0:04:03 **
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 1105.2M, totSessionCpu=0:04:11 **
+
+Usage: optDesign [-help] [-excludeNets <fileName>] [-expandedViews]
+                 [-idealClock] [-incr] [-noEcoRoute] [-outDir <directoryName>]
+                 [-postCTS] [-postRoute] [-preCTS] [-prefix <fileNamePrefix>]
+                 [-selectedNets <fileName>] [-selectedTerms <fileName>] [-setup]
+                 [-targeted] [-timingDebugReport] [-useTransitionFiles] [-drv ] [ -hold [-holdVioData <fileName>] ]
+
+**ERROR: (IMPTCM-48):	"..." is not a legal option for command "optDesign". Either the current option or an option prior to it is not specified correctly.
+**optDesign ... cpu = 0:00:00, real = 0:00:00, mem = 1105.2M, totSessionCpu=0:04:11 **
+
+Usage: optDesign [-help] [-excludeNets <fileName>] [-expandedViews]
+                 [-idealClock] [-incr] [-noEcoRoute] [-outDir <directoryName>]
+                 [-postCTS] [-postRoute] [-preCTS] [-prefix <fileNamePrefix>]
+                 [-selectedNets <fileName>] [-selectedTerms <fileName>] [-setup]
+                 [-targeted] [-timingDebugReport] [-useTransitionFiles] [-drv ] [ -hold [-holdVioData <fileName>] ]
+
+-help                               # Prints out the command usage
+-drv                                # DRV Fixing option  (bool, optional)
+-excludeNets <fileName>             # List of Nets NOT to optimize 
+                                    # (string, optional)
+-expandedViews                      # expandedViews option  (bool, optional)
+-hold                               # Hold Fixing option  (bool, optional)
+-holdVioData <fileName>             # Dump remaining hold violations data
+                                    # (string, optional)
+-idealClock                         # Ideal Clock option  (bool, optional)
+-incr                               # Incremental optimization 
+                                    # (bool, optional)
+-noEcoRoute                         # No Eco Route with -postRoute 
+                                    # (bool, optional)
+-outDir <directoryName>             # Directory for report files 
+                                    # (string, optional)
+-postCTS                            # postCTS option  (bool, optional)
+-postRoute                          # postRoute option  (bool, optional)
+-preCTS                             # preCTS option  (bool, optional)
+-prefix <fileNamePrefix>            # File Name Prefix option 
+                                    # (string, optional)
+-selectedNets <fileName>            # List of Nets to optimize 
+                                    # (string, optional)
+-selectedTerms <fileName>           # List of Terms to optimize 
+                                    # (string, optional)
+-setup                              # Setup/DRV Fixing option  (bool, optional)
+-targeted                           # Target based optmization option
+                                    # (bool, optional)
+-timingDebugReport                  # generate machine readable timing report
+                                    # (bool, optional)
+-useTransitionFiles                 # Fix max_tran from external file
+                                    # (bool, optional)
+
+
+**ERROR: (IMPSYC-194):	Incorrect usage for command 'optDesign'.
+Type 'man IMPSYC-194' for more detail.
+
+invalid command name "-help"
+invalid command name "-idealClock"
+invalid command name "-postCTS"
+invalid command name "-selectedNets"
+invalid command name "-targeted"
+invalid command name "-help"
+invalid command name "-drv"
+invalid command name "-excludeNets"
+invalid command name "-expandedViews"
+invalid command name "-hold"
+invalid command name "-holdVioData"
+invalid command name "-idealClock"
+invalid command name "-incr"
+invalid command name "-noEcoRoute"
+invalid command name "-outDir"
+invalid command name "-postCTS"
+invalid command name "-postRoute"
+invalid command name "-preCTS"
+invalid command name "-prefix"
+invalid command name "-selectedNets"
+invalid command name "-selectedTerms"
+invalid command name "-setup"
+invalid command name "-targeted"
+invalid command name "-timingDebugReport"
+invalid command name "-useTransitionFiles"
+wrong # args: should be "innovus"
+invalid command name "**WARN:"
+invalid command name "**ERROR:"
+wrong # args: should be "innovus"
+invalid command name "**WARN:"
+invalid command name "**ERROR:"
+wrong # args: should be "innovus"
+invalid command name "-help"
+invalid command name "-quiet"
+invalid command name "-help"
+invalid command name "<var_name>"
+invalid command name "<property>"
+invalid command name "-clock"
+invalid command name "-quiet"
+invalid command name "-view"
+wrong # args: should be "innovus"
+<CMD> saveDesign riscv_core_resume.enc
+#% Begin save design ... (date=11/09 15:11:32, mem=1105.2M)
+% Begin Save ccopt configuration ... (date=11/09 15:11:32, mem=1105.2M)
+% End Save ccopt configuration ... (date=11/09 15:11:32, total cpu=0:00:00.0, real=0:00:00.0, peak res=1105.8M, current mem=1105.8M)
+% Begin Save netlist data ... (date=11/09 15:11:32, mem=1105.8M)
+Writing Binary DB to riscv_core_resume.enc.dat/riscv_core.v.bin in single-threaded mode...
+% End Save netlist data ... (date=11/09 15:11:32, total cpu=0:00:00.0, real=0:00:00.0, peak res=1105.8M, current mem=1105.8M)
+Saving symbol-table file ...
+Saving congestion map file riscv_core_resume.enc.dat/riscv_core.route.congmap.gz ...
+% Begin Save AAE data ... (date=11/09 15:11:33, mem=1106.0M)
+Saving AAE Data ...
+% End Save AAE data ... (date=11/09 15:11:33, total cpu=0:00:00.0, real=0:00:00.0, peak res=1106.0M, current mem=1106.0M)
+Saving preference file riscv_core_resume.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=11/09 15:11:33, mem=1106.3M)
+Saving floorplan file ...
+% End Save floorplan data ... (date=11/09 15:11:33, total cpu=0:00:00.0, real=0:00:00.0, peak res=1106.3M, current mem=1106.3M)
+Saving PG file riscv_core_resume.enc.dat/riscv_core.pg.gz, version#2, (Created by Innovus v20.14-s095_1 on Mon Nov  9 15:11:33 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1371.0M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=11/09 15:11:33, mem=1106.4M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=11/09 15:11:33, total cpu=0:00:00.0, real=0:00:00.0, peak res=1106.4M, current mem=1106.4M)
+% Begin Save routing data ... (date=11/09 15:11:33, mem=1106.4M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1371.0M) ***
+% End Save routing data ... (date=11/09 15:11:33, total cpu=0:00:00.1, real=0:00:00.0, peak res=1106.5M, current mem=1106.5M)
+Saving property file riscv_core_resume.enc.dat/riscv_core.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1374.0M) ***
+% Begin Save power constraints data ... (date=11/09 15:11:33, mem=1106.5M)
+% End Save power constraints data ... (date=11/09 15:11:33, total cpu=0:00:00.0, real=0:00:00.0, peak res=1106.5M, current mem=1106.5M)
+rc_typ
+Generated self-contained design riscv_core_resume.enc.dat
+#% End save design ... (date=11/09 15:11:33, total cpu=0:00:00.4, real=0:00:01.0, peak res=1137.1M, current mem=1107.1M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
