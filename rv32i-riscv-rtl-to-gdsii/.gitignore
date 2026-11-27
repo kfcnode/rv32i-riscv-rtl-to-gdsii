@@ -1,0 +1,10 @@
+*.enc
+*.enc.dat/
+xcelium.d/
+*.vcd
+*.shm/
+simvision*.diag
+.simvision/
+.rs_*.tstamp
+fv/
+*.gds

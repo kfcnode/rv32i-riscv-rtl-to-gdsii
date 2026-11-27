@@ -1,0 +1,96 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Nov 09, 2026 at 13:45:42 IST
+xrun
+	-gui
+	-access +rwc
+	-timescale 1ns/1ps
+	rtl/riscv_core.v
+	rtl/control_unit.v
+	rtl/imm_gen.v
+	rtl/regfile.v
+	rtl/alu.v
+	rtl/branch_cmp.v
+	rtl/store_unit.v
+	rtl/load_unit.v
+	rtl/imem.v
+	rtl/dmem.v
+	rtl/riscv_top.v
+	tb/tb_riscv.v
+file: rtl/branch_cmp.v
+	module worklib.branch_cmp:v
+		errors: 0, warnings: 0
+file: rtl/store_unit.v
+	module worklib.store_unit:v
+		errors: 0, warnings: 0
+file: rtl/load_unit.v
+	module worklib.load_unit:v
+		errors: 0, warnings: 0
+file: rtl/imem.v
+	module worklib.imem:v
+		errors: 0, warnings: 0
+file: rtl/dmem.v
+	module worklib.dmem:v
+		errors: 0, warnings: 0
+file: rtl/riscv_top.v
+	module worklib.riscv_top:v
+		errors: 0, warnings: 0
+file: tb/tb_riscv.v
+	module worklib.tb_riscv:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_riscv
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.imem:v <0x3800121a>
+			streams:   2, words:  1111
+		worklib.load_unit:v <0x5b8c306e>
+			streams:   2, words:   787
+		worklib.store_unit:v <0x7ab63990>
+			streams:   1, words:  1485
+		worklib.branch_cmp:v <0x7c5ab829>
+			streams:   2, words:   824
+		worklib.alu:v <0x064e4dee>
+			streams:   2, words:  1216
+		worklib.imm_gen:v <0x162fd2df>
+			streams:   1, words:  1330
+		worklib.control_unit:v <0x6b8adb70>
+			streams:   2, words:  9487
+		worklib.riscv_core:v <0x743dca66>
+			streams:  16, words:  3772
+		worklib.tb_riscv:v <0x69337c30>
+			streams:   8, words:  5810
+		worklib.regfile:v <0x4ae3251b>
+			streams:   5, words:  2219
+		worklib.dmem:v <0x6ea3a079>
+			streams:   8, words:  4619
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                12      12
+		Registers:              30      30
+		Scalar wires:           16       -
+		Expanded wires:         32       1
+		Vectored wires:         31       -
+		Always blocks:          11      11
+		Initial blocks:          8       8
+		Cont. assignments:      21      25
+		Pseudo assignments:      3       3
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_riscv:v
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /opt/cadence/installs/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> run
+cycles=65  x2=210  x3=210  dmem[0]=210
+PASS
+Simulation complete via $finish(1) at time 666 NS + 0
+./tb/tb_riscv.v:18         $finish;
+xcelium> exit
+xmsim: *W,CNTRCW: Multiple control-C's detected. One more will exit simulation.
+xmsim: *F,CNTRCF: Multiple control-C's detected. Exiting simulation.
+TOOL:	xrun(64)	20.09-s012: Exiting on Nov 09, 2026 at 13:50:52 IST  (total: 00:05:10)

@@ -1,0 +1,9 @@
+create_library_set -name libs_max -timing [list /opt/PDKs/digital/90nm/dig/lib/slow.lib]
+create_library_set -name libs_min -timing [list /opt/PDKs/digital/90nm/dig/lib/fast.lib]
+create_rc_corner -name rc_typ -cap_table /opt/PDKs/digital/90nm/dig/Captable/gpdk090.lef.extended.CapTbl
+create_delay_corner -name dc_max -library_set libs_max -rc_corner rc_typ
+create_delay_corner -name dc_min -library_set libs_min -rc_corner rc_typ
+create_constraint_mode -name func -sdc_files [list netlist/riscv_core_out.sdc]
+create_analysis_view -name func_max -constraint_mode func -delay_corner dc_max
+create_analysis_view -name func_min -constraint_mode func -delay_corner dc_min
+set_analysis_view -setup [list func_max] -hold [list func_min]
